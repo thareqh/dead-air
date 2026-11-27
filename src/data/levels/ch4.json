@@ -1,0 +1,16328 @@
+{
+ "id": "ch4",
+ "name": "Chapter 4: The Transmitter Hall",
+ "blender": true,
+ "modelTriangles": 3600,
+ "poweredLights": false,
+ "spawn": {
+  "x": -2.2,
+  "y": 0.05,
+  "z": 0,
+  "yawDeg": -90
+ },
+ "reverb": "hall",
+ "surface": "concrete",
+ "atlas": {
+  "texelsPerMeter": 12,
+  "padding": 1,
+  "inset": 0.012
+ },
+ "materials": {
+  "wallHi": {
+   "tex": "concrete_wall_006",
+   "scale": 2,
+   "tint": "#a8a49c"
+  },
+  "wallLo": {
+   "tex": "concrete_wall_006",
+   "scale": 2,
+   "tint": "#7d7a74"
+  },
+  "ceiling": {
+   "tex": "painted_plaster_wall",
+   "scale": 3,
+   "tint": "#6d706c"
+  },
+  "floor": {
+   "tex": "hangar_concrete_floor",
+   "scale": 2,
+   "tint": "#ffffff"
+  },
+  "concrete": {
+   "tex": "hangar_concrete_floor",
+   "scale": 2,
+   "tint": "#ffffff"
+  },
+  "grate": {
+   "tex": "metal_grate_rusty",
+   "scale": 0.5,
+   "tint": "#b8aaa0"
+  },
+  "wood": {
+   "tex": "wood_table_worn",
+   "scale": 1.4,
+   "tint": "#cdbfb2"
+  },
+  "metal": {
+   "tex": "green_metal_rust",
+   "scale": 1,
+   "tint": "#b4bcb6"
+  },
+  "panel": {
+   "tex": "transmitter_panel",
+   "scale": 1.2,
+   "tint": "#ffffff"
+  },
+  "rust": {
+   "tex": "rusty_metal_02",
+   "scale": 0.9,
+   "tint": "#b0a69e"
+  },
+  "trim": {
+   "color": "#2e3532",
+   "roughness": 0.55
+  },
+  "black": {
+   "color": "#0e0e10",
+   "roughness": 0.62
+  },
+  "brass": {
+   "color": "#8a6f3a",
+   "roughness": 0.4
+  },
+  "cardboard": {
+   "color": "#7a6248",
+   "roughness": 0.92
+  },
+  "paper": {
+   "color": "#b4ad9a",
+   "roughness": 0.95
+  },
+  "cream": {
+   "color": "#a69d84",
+   "roughness": 0.7
+  },
+  "green": {
+   "color": "#22392b",
+   "roughness": 0.8
+  }
+ },
+ "lights": [
+  {
+   "type": "point",
+   "n": "LOW scope glow",
+   "p": [
+    4.94,
+    1.09,
+    -8.33
+   ],
+   "color": "#3dff7a",
+   "intensity": 0.04,
+   "radius": 0.05
+  },
+  {
+   "type": "point",
+   "n": "MID scope glow",
+   "p": [
+    11.94,
+    1.09,
+    8.33
+   ],
+   "color": "#3dff7a",
+   "intensity": 0.04,
+   "radius": 0.05
+  },
+  {
+   "type": "point",
+   "n": "HIGH scope glow",
+   "p": [
+    18.94,
+    1.09,
+    -8.33
+   ],
+   "color": "#3dff7a",
+   "intensity": 0.04,
+   "radius": 0.05
+  },
+  {
+   "type": "point",
+   "n": "Renn's lamp",
+   "p": [
+    1.8,
+    1.24,
+    8.45
+   ],
+   "color": "#ffc27a",
+   "intensity": 0.4,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "work light over the cage",
+   "p": [
+    22.2,
+    4.2,
+    0
+   ],
+   "color": "#ffb066",
+   "intensity": 1.1,
+   "radius": 0.06
+  },
+  {
+   "type": "sky",
+   "n": "roof hatch (night sky)",
+   "c": [
+    7.5,
+    5.95,
+    0
+   ],
+   "u": [
+    0.7,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    0,
+    0.7
+   ],
+   "nrm": [
+    0,
+    -1,
+    0
+   ],
+   "color": "#6f8fc4",
+   "radiance": 7.5
+  },
+  {
+   "type": "sky",
+   "n": "roof hatch (night sky)",
+   "c": [
+    15.5,
+    5.95,
+    0
+   ],
+   "u": [
+    0.7,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    0,
+    0.7
+   ],
+   "nrm": [
+    0,
+    -1,
+    0
+   ],
+   "color": "#6f8fc4",
+   "radiance": 7.5
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    0.6,
+    2.52,
+    8.71
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.5,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    0.6,
+    2.52,
+    -8.71
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.5,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    23.6,
+    2.52,
+    8.71
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.5,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    12,
+    2.52,
+    -8.71
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.5,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    4.5,
+    2.42,
+    -9.51
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.45,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    14,
+    2.42,
+    -11.09
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.45,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    0.51,
+    2.42,
+    -15.2
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.3,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    6.51,
+    2.42,
+    -13.4
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.35,
+   "radius": 0.04
+  },
+  {
+   "type": "point",
+   "n": "emergency lamp",
+   "p": [
+    17.49,
+    2.42,
+    -15.6
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.3,
+   "radius": 0.04
+  }
+ ],
+ "dynLights": [
+  {
+   "type": "point",
+   "p": [
+    22.2,
+    4,
+    0
+   ],
+   "color": "#ffb066",
+   "intensity": 5,
+   "distance": 9
+  },
+  {
+   "type": "point",
+   "p": [
+    0.8,
+    2.4,
+    -8.5
+   ],
+   "color": "#ff2a12",
+   "intensity": 4,
+   "distance": 7
+  }
+ ],
+ "bake": {
+  "emax": 16,
+  "directSamples": 4,
+  "skySamples": 16,
+  "gatherSamples": 40,
+  "bounces": 2,
+  "bounceBoost": 1.5,
+  "ambient": {
+   "color": "#7f96bd",
+   "irradiance": 0.17,
+   "aoDistance": 1.6
+  }
+ },
+ "fx": {
+  "fog": {
+   "color": "#05070b",
+   "density": 0.045
+  },
+  "exposure": 1.45,
+  "probe": [
+   12,
+   1.6,
+   -2.3
+  ],
+  "dynamicAmbient": [
+   0.03,
+   0.04,
+   0.06
+  ],
+  "skyCards": [],
+  "dust": null
+ },
+ "prims": [
+  {
+   "t": "box",
+   "n": "bulkhead vestibule floor",
+   "p": [
+    -1.5,
+    -0.1,
+    0
+   ],
+   "s": [
+    3.2,
+    0.2,
+    2.2
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule ceiling",
+   "p": [
+    -1.5,
+    6.1,
+    0
+   ],
+   "s": [
+    3.2,
+    0.2,
+    2.2
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall N",
+   "p": [
+    -1.5,
+    0.5,
+    1.05
+   ],
+   "s": [
+    3.2,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall N",
+   "p": [
+    -1.5,
+    3.5,
+    1.05
+   ],
+   "s": [
+    3.2,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim N",
+   "p": [
+    -1.5,
+    0.06,
+    0.989
+   ],
+   "s": [
+    3.2,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim N",
+   "p": [
+    -1.5,
+    1.02,
+    0.989
+   ],
+   "s": [
+    3.2,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall S",
+   "p": [
+    -1.5,
+    0.5,
+    -1.05
+   ],
+   "s": [
+    3.2,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall S",
+   "p": [
+    -1.5,
+    3.5,
+    -1.05
+   ],
+   "s": [
+    3.2,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim S",
+   "p": [
+    -1.5,
+    0.06,
+    -0.989
+   ],
+   "s": [
+    3.2,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim S",
+   "p": [
+    -1.5,
+    1.02,
+    -0.989
+   ],
+   "s": [
+    3.2,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall E",
+   "p": [
+    0.05,
+    0.5,
+    -0.9
+   ],
+   "s": [
+    0.1,
+    1,
+    0.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall E",
+   "p": [
+    0.05,
+    3.5,
+    -0.9
+   ],
+   "s": [
+    0.1,
+    5,
+    0.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim E",
+   "p": [
+    -0.011,
+    0.06,
+    -0.9
+   ],
+   "s": [
+    0.02,
+    0.12,
+    0.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim E",
+   "p": [
+    -0.011,
+    1.02,
+    -0.9
+   ],
+   "s": [
+    0.024,
+    0.045,
+    0.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall E",
+   "p": [
+    0.05,
+    4.2,
+    0
+   ],
+   "s": [
+    0.1,
+    3.6,
+    1.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall E",
+   "p": [
+    0.05,
+    0.5,
+    0.9
+   ],
+   "s": [
+    0.1,
+    1,
+    0.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx",
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall E",
+   "p": [
+    0.05,
+    3.5,
+    0.9
+   ],
+   "s": [
+    0.1,
+    5,
+    0.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx",
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim E",
+   "p": [
+    -0.011,
+    0.06,
+    0.9
+   ],
+   "s": [
+    0.02,
+    0.12,
+    0.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim E",
+   "p": [
+    -0.011,
+    1.02,
+    0.9
+   ],
+   "s": [
+    0.024,
+    0.045,
+    0.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall W",
+   "p": [
+    -3.05,
+    0.5,
+    0
+   ],
+   "s": [
+    0.1,
+    1,
+    2.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule wall W",
+   "p": [
+    -3.05,
+    3.5,
+    0
+   ],
+   "s": [
+    0.1,
+    5,
+    2.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim W",
+   "p": [
+    -2.989,
+    0.06,
+    0
+   ],
+   "s": [
+    0.02,
+    0.12,
+    2.2
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "bulkhead vestibule trim W",
+   "p": [
+    -2.989,
+    1.02,
+    0
+   ],
+   "s": [
+    0.024,
+    0.045,
+    2.2
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall floor",
+   "p": [
+    12.1,
+    -0.1,
+    0
+   ],
+   "s": [
+    24,
+    0.2,
+    18.2
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall ceiling",
+   "p": [
+    12.1,
+    6.1,
+    0
+   ],
+   "s": [
+    24,
+    0.2,
+    18.2
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall N",
+   "p": [
+    11.07,
+    0.5,
+    9.05
+   ],
+   "s": [
+    21.94,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall N",
+   "p": [
+    11.07,
+    3.5,
+    9.05
+   ],
+   "s": [
+    21.94,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim N",
+   "p": [
+    11.07,
+    0.06,
+    8.989
+   ],
+   "s": [
+    21.94,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim N",
+   "p": [
+    11.07,
+    1.02,
+    8.989
+   ],
+   "s": [
+    21.94,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall N",
+   "p": [
+    22.5,
+    4.03,
+    9.05
+   ],
+   "s": [
+    0.92,
+    3.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall N",
+   "p": [
+    23.53,
+    0.5,
+    9.05
+   ],
+   "s": [
+    1.14,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall N",
+   "p": [
+    23.53,
+    3.5,
+    9.05
+   ],
+   "s": [
+    1.14,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim N",
+   "p": [
+    23.53,
+    0.06,
+    8.989
+   ],
+   "s": [
+    1.14,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim N",
+   "p": [
+    23.53,
+    1.02,
+    8.989
+   ],
+   "s": [
+    1.14,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    4.32,
+    0.5,
+    -9.05
+   ],
+   "s": [
+    8.44,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    4.32,
+    3.5,
+    -9.05
+   ],
+   "s": [
+    8.44,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    4.32,
+    0.06,
+    -8.989
+   ],
+   "s": [
+    8.44,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    4.32,
+    1.02,
+    -8.989
+   ],
+   "s": [
+    8.44,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    9,
+    4.03,
+    -9.05
+   ],
+   "s": [
+    0.92,
+    3.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    12.8,
+    0.5,
+    -9.05
+   ],
+   "s": [
+    6.68,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    12.8,
+    3.5,
+    -9.05
+   ],
+   "s": [
+    6.68,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    12.8,
+    0.06,
+    -8.989
+   ],
+   "s": [
+    6.68,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    12.8,
+    1.02,
+    -8.989
+   ],
+   "s": [
+    6.68,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    16.6,
+    4.03,
+    -9.05
+   ],
+   "s": [
+    0.92,
+    3.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    20.58,
+    0.5,
+    -9.05
+   ],
+   "s": [
+    7.04,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall S",
+   "p": [
+    20.58,
+    3.5,
+    -9.05
+   ],
+   "s": [
+    7.04,
+    5,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    20.58,
+    0.06,
+    -8.989
+   ],
+   "s": [
+    7.04,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim S",
+   "p": [
+    20.58,
+    1.02,
+    -8.989
+   ],
+   "s": [
+    7.04,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall E",
+   "p": [
+    24.05,
+    0.5,
+    0
+   ],
+   "s": [
+    0.1,
+    1,
+    18.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall E",
+   "p": [
+    24.05,
+    3.5,
+    0
+   ],
+   "s": [
+    0.1,
+    5,
+    18.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim E",
+   "p": [
+    23.989,
+    0.06,
+    0
+   ],
+   "s": [
+    0.02,
+    0.12,
+    18.2
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim E",
+   "p": [
+    23.989,
+    1.02,
+    0
+   ],
+   "s": [
+    0.024,
+    0.045,
+    18.2
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall W",
+   "p": [
+    0.15,
+    0.5,
+    -4.9
+   ],
+   "s": [
+    0.1,
+    1,
+    8.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall W",
+   "p": [
+    0.15,
+    3.5,
+    -4.9
+   ],
+   "s": [
+    0.1,
+    5,
+    8.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim W",
+   "p": [
+    0.211,
+    0.06,
+    -4.9
+   ],
+   "s": [
+    0.02,
+    0.12,
+    8.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim W",
+   "p": [
+    0.211,
+    1.02,
+    -4.9
+   ],
+   "s": [
+    0.024,
+    0.045,
+    8.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall W",
+   "p": [
+    0.15,
+    4.2,
+    0
+   ],
+   "s": [
+    0.1,
+    3.6,
+    1.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall W",
+   "p": [
+    0.15,
+    0.5,
+    4.9
+   ],
+   "s": [
+    0.1,
+    1,
+    8.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px",
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall wall W",
+   "p": [
+    0.15,
+    3.5,
+    4.9
+   ],
+   "s": [
+    0.1,
+    5,
+    8.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px",
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim W",
+   "p": [
+    0.211,
+    0.06,
+    4.9
+   ],
+   "s": [
+    0.02,
+    0.12,
+    8.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "transmitter hall trim W",
+   "p": [
+    0.211,
+    1.02,
+    4.9
+   ],
+   "s": [
+    0.024,
+    0.045,
+    8.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    0.1,
+    1.2,
+    -0.735
+   ],
+   "s": [
+    0.24,
+    2.4,
+    0.07
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    0.1,
+    1.2,
+    0.735
+   ],
+   "s": [
+    0.24,
+    2.4,
+    0.07
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    0.1,
+    2.435,
+    0
+   ],
+   "s": [
+    0.24,
+    0.07,
+    1.54
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    22.005,
+    1.03,
+    9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    22.995,
+    1.03,
+    9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    22.5,
+    2.095,
+    9.1
+   ],
+   "s": [
+    1.06,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "bulkhead (shut)",
+   "p": [
+    -2.97,
+    1.05,
+    0
+   ],
+   "s": [
+    0.04,
+    2.1,
+    1
+   ],
+   "m": "rust",
+   "faces": [
+    "px"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "bulkhead wheel",
+   "p": [
+    -2.92,
+    1.15,
+    0
+   ],
+   "r": 0.18,
+   "h": 0.04,
+   "m": "rust",
+   "axis": "x"
+  },
+  {
+   "t": "box",
+   "n": "service door (chained)",
+   "p": [
+    1.3,
+    1.03,
+    -8.97
+   ],
+   "s": [
+    0.92,
+    2.06,
+    0.04
+   ],
+   "m": "metal",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "chain",
+   "p": [
+    1.3,
+    1.05,
+    -8.93
+   ],
+   "s": [
+    0.6,
+    0.04,
+    0.03
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    3.992,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    3.992,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    3.795,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.139,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.746,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.992,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.238,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    3.992,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.746,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.992,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.238,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    4.975,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    4.975,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.778,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.123,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.729,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.975,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.221,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    4.975,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.778,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.123,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.729,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.975,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.221,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    5.958,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    5.958,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.762,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.106,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.713,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.958,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.204,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    5.958,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.762,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.106,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.713,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.958,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.204,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    6.942,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.942,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.696,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.942,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.188,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.942,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.745,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.089,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.696,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.942,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.188,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    7.925,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.925,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.728,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.073,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.679,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.925,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.171,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.925,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.728,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.073,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.679,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.925,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.171,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    8.908,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.953,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.908,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.712,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.056,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.663,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.908,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.154,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.908,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.688,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.663,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.908,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.154,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet row (collision only)",
+   "p": [
+    6.45,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    5.9,
+    2.4,
+    0.82
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    11.093,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.093,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.846,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.093,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.339,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.093,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.846,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.093,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.339,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    12.079,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.079,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.832,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.079,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.325,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.079,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.832,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.079,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.325,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    13.064,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    13.064,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.867,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.212,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.818,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.064,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.311,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    13.064,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.818,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.064,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.311,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    14.05,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    14.05,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.853,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.198,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.804,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.05,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.296,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    14.05,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.853,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.198,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.804,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.05,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.296,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    15.036,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    15.036,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.789,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.036,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.282,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    15.036,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.839,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.184,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.789,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.036,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.282,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    16.021,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    16.021,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.824,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    16.169,
+    1.75,
+    -5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.775,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.021,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.268,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    16.021,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.824,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    16.169,
+    1.75,
+    -4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.775,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.021,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.268,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    17.007,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    0.956,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    17.007,
+    0.55,
+    -5.005
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.761,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.007,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.254,
+    1.35,
+    -5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    17.007,
+    0.55,
+    -4.195
+   ],
+   "s": [
+    0.69,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.761,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.007,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.254,
+    1.35,
+    -4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet row (collision only)",
+   "p": [
+    14.05,
+    1.2,
+    -4.6
+   ],
+   "s": [
+    6.9,
+    2.4,
+    0.82
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    6.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    7.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    8.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    9.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    9.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    9.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    10.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    10.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    10.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    11.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    11.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    11.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    12.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    13.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    13.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    13.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    13.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    14.5,
+    1.2,
+    0
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    14.5,
+    0.55,
+    -0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.3,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.65,
+    1.75,
+    -0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.25,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.5,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.75,
+    1.35,
+    -0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    14.5,
+    0.55,
+    0.405
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.3,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.65,
+    1.75,
+    0.407
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.25,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.5,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.75,
+    1.35,
+    0.42
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet row (collision only)",
+   "p": [
+    10.5,
+    1.2,
+    0
+   ],
+   "s": [
+    9,
+    2.4,
+    0.82
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    3.99,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    3.99,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    3.794,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.137,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.745,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.99,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.235,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    3.99,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    3.794,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.137,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.745,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    3.99,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.235,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    4.97,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    4.97,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.774,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.117,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.725,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.97,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.215,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    4.97,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    4.774,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.117,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.725,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    4.97,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.215,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    5.95,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    5.95,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.705,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.95,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.195,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    5.95,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    5.754,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.097,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.705,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    5.95,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.195,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    6.93,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.93,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    6.734,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.077,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.685,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.93,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.175,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    6.93,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.685,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    6.93,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.175,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    7.91,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.91,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.714,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.057,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.665,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.91,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.155,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    7.91,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    7.714,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.057,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.665,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    7.91,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.155,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    8.89,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.89,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.694,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.037,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.645,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.89,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.135,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    8.89,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    8.694,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.037,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.645,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    8.89,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.135,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    9.87,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    9.87,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.674,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.017,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.625,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.87,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.115,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    9.87,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    9.674,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.017,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.625,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    9.87,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.115,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    10.85,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    10.85,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.654,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.997,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.605,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.85,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.095,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    10.85,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.654,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    10.997,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.605,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    10.85,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.095,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    11.83,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.83,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    11.634,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    11.977,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.585,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.83,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.075,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    11.83,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.585,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    11.83,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.075,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    12.81,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.95,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.81,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.614,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.957,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.565,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.81,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.055,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    12.81,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.686,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.614,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    12.957,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.565,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    12.81,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    13.055,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet row (collision only)",
+   "p": [
+    8.4,
+    1.2,
+    4.6
+   ],
+   "s": [
+    9.8,
+    2.4,
+    0.82
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    15,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    15,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.8,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.15,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#7dff9a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.75,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.25,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    15,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    14.8,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.15,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    14.75,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.25,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    16,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    16,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.8,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    16.15,
+    1.75,
+    4.193
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.75,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.25,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    16,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    15.8,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    16.15,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    15.75,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.25,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "transmitter cabinet",
+   "p": [
+    17,
+    1.2,
+    4.6
+   ],
+   "s": [
+    0.97,
+    2.4,
+    0.8
+   ],
+   "m": "panel",
+   "faces": [
+    "px",
+    "nx",
+    "pz",
+    "nz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    17,
+    0.55,
+    4.195
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.75,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.25,
+    1.35,
+    4.18
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet grille",
+   "p": [
+    17,
+    0.55,
+    5.005
+   ],
+   "s": [
+    0.7,
+    0.5,
+    0.01
+   ],
+   "m": "black",
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    16.8,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.16,
+    0.08,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1.4,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "meter",
+   "p": [
+    17.15,
+    1.75,
+    5.007
+   ],
+   "s": [
+    0.1,
+    0.05,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#ffb347",
+   "emissiveIntensity": 1,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    16.75,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "cyl",
+   "n": "dial",
+   "p": [
+    17.25,
+    1.35,
+    5.02
+   ],
+   "r": 0.03,
+   "h": 0.03,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "cabinet row (collision only)",
+   "p": [
+    16,
+    1.2,
+    4.6
+   ],
+   "s": [
+    3,
+    2.4,
+    0.82
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "mast feeder",
+   "p": [
+    23.75,
+    3,
+    3.2
+   ],
+   "r": 0.1,
+   "h": 6,
+   "m": "black"
+  },
+  {
+   "t": "cyl",
+   "n": "mast feeder",
+   "p": [
+    23.75,
+    3,
+    3.6
+   ],
+   "r": 0.1,
+   "h": 6,
+   "m": "black"
+  },
+  {
+   "t": "cyl",
+   "n": "mast feeder",
+   "p": [
+    23.75,
+    3,
+    -3.4
+   ],
+   "r": 0.1,
+   "h": 6,
+   "m": "black"
+  },
+  {
+   "t": "cyl",
+   "n": "mast feeder (across)",
+   "p": [
+    12,
+    5.6,
+    3.4
+   ],
+   "r": 0.12,
+   "h": 23.4,
+   "m": "black",
+   "axis": "x"
+  },
+  {
+   "t": "box",
+   "n": "catwalk",
+   "p": [
+    12,
+    3.4,
+    -8.45
+   ],
+   "s": [
+    23,
+    0.06,
+    1.1
+   ],
+   "m": "grate",
+   "faces": [
+    "py",
+    "ny",
+    "pz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "catwalk rail",
+   "p": [
+    12,
+    4.45,
+    -7.93
+   ],
+   "s": [
+    23,
+    0.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk rail (mid)",
+   "p": [
+    12,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    23,
+    0.04,
+    0.04
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    1,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    2.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    4,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    5.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    7,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    8.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    10,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    11.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    13,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    14.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    16,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    17.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    19,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    20.5,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    22,
+    3.95,
+    -7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk",
+   "p": [
+    12,
+    3.4,
+    8.45
+   ],
+   "s": [
+    23,
+    0.06,
+    1.1
+   ],
+   "m": "grate",
+   "faces": [
+    "py",
+    "ny",
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "catwalk rail",
+   "p": [
+    12,
+    4.45,
+    7.93
+   ],
+   "s": [
+    23,
+    0.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk rail (mid)",
+   "p": [
+    12,
+    3.95,
+    7.93
+   ],
+   "s": [
+    23,
+    0.04,
+    0.04
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    1,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    2.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    4,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    5.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    7,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    8.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    10,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    11.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    13,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    14.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    16,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    17.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    19,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    20.5,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "catwalk post",
+   "p": [
+    22,
+    3.95,
+    7.93
+   ],
+   "s": [
+    0.05,
+    1.05,
+    0.05
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "ladder rung (broken off)",
+   "p": [
+    0.32,
+    2.4,
+    -7.6
+   ],
+   "s": [
+    0.04,
+    0.03,
+    0.42
+   ],
+   "m": "rust"
+  },
+  {
+   "t": "box",
+   "n": "ladder rung (broken off)",
+   "p": [
+    0.32,
+    2.72,
+    -7.6
+   ],
+   "s": [
+    0.04,
+    0.03,
+    0.42
+   ],
+   "m": "rust"
+  },
+  {
+   "t": "box",
+   "n": "ladder rung (broken off)",
+   "p": [
+    0.32,
+    3.04,
+    -7.6
+   ],
+   "s": [
+    0.04,
+    0.03,
+    0.42
+   ],
+   "m": "rust"
+  },
+  {
+   "t": "box",
+   "n": "ladder rung (broken off)",
+   "p": [
+    0.32,
+    3.36,
+    -7.6
+   ],
+   "s": [
+    0.04,
+    0.03,
+    0.42
+   ],
+   "m": "rust"
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    5,
+    0.395,
+    -8.5
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "LOW scope",
+   "p": [
+    5,
+    1,
+    -8.68
+   ],
+   "s": [
+    0.55,
+    0.42,
+    0.4
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "LOW scope screen",
+   "p": [
+    4.94,
+    1.03,
+    -8.475
+   ],
+   "s": [
+    0.32,
+    0.24,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#3dff7a",
+   "emissiveIntensity": 0.9,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "LOW dial",
+   "p": [
+    5.18,
+    0.95,
+    -8.47
+   ],
+   "r": 0.045,
+   "h": 0.03,
+   "m": "brass",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "patch bay",
+   "p": [
+    4.3,
+    1.14,
+    -8.94
+   ],
+   "s": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    12,
+    0.395,
+    8.5
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 180
+  },
+  {
+   "t": "box",
+   "n": "MID scope",
+   "p": [
+    12,
+    1,
+    8.68
+   ],
+   "s": [
+    0.55,
+    0.42,
+    0.4
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "MID scope screen",
+   "p": [
+    11.94,
+    1.03,
+    8.475
+   ],
+   "s": [
+    0.32,
+    0.24,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#3dff7a",
+   "emissiveIntensity": 0.9,
+   "faces": [
+    "nz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "MID dial",
+   "p": [
+    12.18,
+    0.95,
+    8.47
+   ],
+   "r": 0.045,
+   "h": 0.03,
+   "m": "brass",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "patch bay",
+   "p": [
+    11.3,
+    1.14,
+    8.94
+   ],
+   "s": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    19,
+    0.395,
+    -8.5
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "HIGH scope",
+   "p": [
+    19,
+    1,
+    -8.68
+   ],
+   "s": [
+    0.55,
+    0.42,
+    0.4
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "HIGH scope screen",
+   "p": [
+    18.94,
+    1.03,
+    -8.475
+   ],
+   "s": [
+    0.32,
+    0.24,
+    0.01
+   ],
+   "m": "none",
+   "emissive": "#3dff7a",
+   "emissiveIntensity": 0.9,
+   "faces": [
+    "pz"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "HIGH dial",
+   "p": [
+    19.18,
+    0.95,
+    -8.47
+   ],
+   "r": 0.045,
+   "h": 0.03,
+   "m": "brass",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "patch bay",
+   "p": [
+    18.3,
+    1.14,
+    -8.94
+   ],
+   "s": [
+    0.5,
+    0.7,
+    0.1
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    2.4,
+    0.395,
+    8.3
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 180
+  },
+  {
+   "t": "box",
+   "n": "SchoolChair_01 (proxy)",
+   "p": [
+    2.4,
+    0.5,
+    7.5
+   ],
+   "s": [
+    0.56,
+    1,
+    0.68
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 190
+  },
+  {
+   "t": "cyl",
+   "n": "microphone stand",
+   "p": [
+    2.6,
+    0.91,
+    8.45
+   ],
+   "r": 0.012,
+   "h": 0.24,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "microphone",
+   "p": [
+    2.6,
+    1.06,
+    8.42
+   ],
+   "r": 0.028,
+   "h": 0.08,
+   "m": "black",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "photograph (Ellen)",
+   "p": [
+    2.1,
+    0.86,
+    8.62
+   ],
+   "s": [
+    0.1,
+    0.14,
+    0.01
+   ],
+   "m": "paper",
+   "yaw": 10
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.56,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.56,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.72,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.72,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.88,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.88,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.04,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.04,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.2,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.2,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.36,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.36,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.52,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.52,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.68,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.68,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.84,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    21.84,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.16,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.16,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.32,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.32,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.48,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.48,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.64,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.64,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.8,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.8,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.96,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    22.96,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.12,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.12,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.28,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.28,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.44,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.44,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.6,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.6,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.76,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.76,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.92,
+    1.45,
+    2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    23.92,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -2.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -2.44
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -2.28
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -2.12
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.96
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.8
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.64
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.48
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.32
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1.16
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -1
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -0.84
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    -0.68
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    0.6
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    0.76
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    0.92
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.08
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.24
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.4
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.56
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.72
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    1.88
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    2.04
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    2.2
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    2.36
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "cage bar",
+   "p": [
+    20.4,
+    1.45,
+    2.52
+   ],
+   "r": 0.014,
+   "h": 2.9,
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "cage rail",
+   "p": [
+    22.2,
+    2.9,
+    -2.6
+   ],
+   "s": [
+    3.6,
+    0.06,
+    0.06
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "cage rail",
+   "p": [
+    22.2,
+    2.9,
+    2.6
+   ],
+   "s": [
+    3.6,
+    0.06,
+    0.06
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "cage rail",
+   "p": [
+    20.4,
+    2.9,
+    0
+   ],
+   "s": [
+    0.06,
+    0.06,
+    5.2
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "cage roof grid",
+   "p": [
+    22.2,
+    2.92,
+    0
+   ],
+   "s": [
+    3.6,
+    0.02,
+    5.2
+   ],
+   "m": "black",
+   "faces": [
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "cage (collision only)",
+   "p": [
+    22.2,
+    1.5,
+    -2.6
+   ],
+   "s": [
+    3.6,
+    3,
+    0.06
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cage (collision only)",
+   "p": [
+    22.2,
+    1.5,
+    2.6
+   ],
+   "s": [
+    3.6,
+    3,
+    0.06
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cage (collision only)",
+   "p": [
+    20.4,
+    1.5,
+    -1.555
+   ],
+   "s": [
+    0.06,
+    3,
+    2.09
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cage (collision only)",
+   "p": [
+    20.4,
+    1.5,
+    1.555
+   ],
+   "s": [
+    0.06,
+    3,
+    2.09
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    20.4,
+    1.03,
+    -0.495
+   ],
+   "s": [
+    0.24,
+    2.06,
+    0.07
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    20.4,
+    1.03,
+    0.495
+   ],
+   "s": [
+    0.24,
+    2.06,
+    0.07
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    20.4,
+    2.095,
+    0
+   ],
+   "s": [
+    0.24,
+    0.07,
+    1.06
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "interlock",
+   "p": [
+    20.34,
+    1,
+    0.64
+   ],
+   "s": [
+    0.06,
+    0.12,
+    0.1
+   ],
+   "m": "none",
+   "emissive": "#ff3a20",
+   "emissiveIntensity": 2.5
+  },
+  {
+   "t": "box",
+   "n": "interlock",
+   "p": [
+    20.34,
+    1.35,
+    0.64
+   ],
+   "s": [
+    0.06,
+    0.12,
+    0.1
+   ],
+   "m": "none",
+   "emissive": "#ff3a20",
+   "emissiveIntensity": 2.5
+  },
+  {
+   "t": "box",
+   "n": "interlock",
+   "p": [
+    20.34,
+    1.7,
+    0.64
+   ],
+   "s": [
+    0.06,
+    0.12,
+    0.1
+   ],
+   "m": "none",
+   "emissive": "#ff3a20",
+   "emissiveIntensity": 2.5
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    23.3,
+    0.395,
+    0
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "feed deck",
+   "p": [
+    23.25,
+    0.87,
+    0.55
+   ],
+   "s": [
+    0.4,
+    0.16,
+    0.5
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "TRANSMIT",
+   "p": [
+    23.04,
+    0.91,
+    0.55
+   ],
+   "s": [
+    0.01,
+    0.06,
+    0.14
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 2.2,
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "master reel machine",
+   "p": [
+    23.55,
+    1,
+    -1.7
+   ],
+   "s": [
+    0.6,
+    2,
+    0.9
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "master reel panel",
+   "p": [
+    23.245,
+    1.45,
+    -1.7
+   ],
+   "s": [
+    0.01,
+    0.9,
+    0.8
+   ],
+   "m": "metal",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "work light",
+   "p": [
+    22.2,
+    4.35,
+    0
+   ],
+   "s": [
+    0.3,
+    0.12,
+    0.2
+   ],
+   "m": "none",
+   "emissive": "#ffb066",
+   "emissiveIntensity": 2
+  },
+  {
+   "t": "cyl",
+   "n": "work light cable",
+   "p": [
+    22.2,
+    5.2,
+    0
+   ],
+   "r": 0.01,
+   "h": 1.6,
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "roof hatch",
+   "p": [
+    7.5,
+    5.99,
+    0
+   ],
+   "s": [
+    1.4,
+    0.02,
+    1.4
+   ],
+   "m": "none",
+   "emissive": "#5d7fb8",
+   "emissiveIntensity": 0.6,
+   "faces": [
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "roof hatch",
+   "p": [
+    15.5,
+    5.99,
+    0
+   ],
+   "s": [
+    1.4,
+    0.02,
+    1.4
+   ],
+   "m": "none",
+   "emissive": "#5d7fb8",
+   "emissiveIntensity": 0.6,
+   "faces": [
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    0.6,
+    2.6,
+    8.96
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    0.6,
+    2.6,
+    8.915
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    0.6,
+    2.6,
+    -8.96
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    0.6,
+    2.6,
+    -8.915
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    23.6,
+    2.6,
+    8.96
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    23.6,
+    2.6,
+    8.915
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    12,
+    2.6,
+    -8.96
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    12,
+    2.6,
+    -8.915
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_sw",
+   "p": [
+    2.6,
+    0.95,
+    -8.71
+   ],
+   "s": [
+    0.9,
+    1.9,
+    0.58
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_n1",
+   "p": [
+    8.4,
+    0.95,
+    8.71
+   ],
+   "s": [
+    0.9,
+    1.9,
+    0.58
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_n2",
+   "p": [
+    16.6,
+    0.95,
+    8.71
+   ],
+   "s": [
+    0.9,
+    1.9,
+    0.58
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_s",
+   "p": [
+    14.6,
+    0.95,
+    -8.71
+   ],
+   "s": [
+    0.9,
+    1.9,
+    0.58
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "radio shelf",
+   "p": [
+    0.38,
+    1.1,
+    -5.5
+   ],
+   "s": [
+    0.3,
+    0.03,
+    0.7
+   ],
+   "m": "wood",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "radio shelf",
+   "p": [
+    23.62,
+    1.1,
+    6.5
+   ],
+   "s": [
+    0.3,
+    0.03,
+    0.7
+   ],
+   "m": "wood",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "old_military_crate (proxy)",
+   "p": [
+    10,
+    0.15,
+    -7.6
+   ],
+   "s": [
+    1.81,
+    0.3,
+    0.98
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 10
+  },
+  {
+   "t": "box",
+   "n": "portable_generator (proxy)",
+   "p": [
+    1,
+    0.289,
+    -2.5
+   ],
+   "s": [
+    0.819,
+    0.577,
+    0.564
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "steel_frame_shelves_03 (proxy)",
+   "p": [
+    4.9,
+    1.156,
+    8.62
+   ],
+   "s": [
+    2.351,
+    2.312,
+    0.721
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 180
+  },
+  {
+   "t": "box",
+   "n": "metal_tool_chest (proxy)",
+   "p": [
+    21.3,
+    0.326,
+    -8.62
+   ],
+   "s": [
+    0.685,
+    0.652,
+    0.407
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 180
+  },
+  {
+   "t": "box",
+   "n": "utility_box_01 (proxy)",
+   "p": [
+    0.45,
+    0.56,
+    5.5
+   ],
+   "s": [
+    0.52,
+    1.12,
+    0.432
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "utility_box_01 (proxy)",
+   "p": [
+    0.45,
+    0.56,
+    -6.6
+   ],
+   "s": [
+    0.52,
+    1.12,
+    0.432
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "cardboard_box_01 (proxy)",
+   "p": [
+    11.2,
+    0.171,
+    -8.5
+   ],
+   "s": [
+    0.388,
+    0.342,
+    0.516
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 18
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    8.505,
+    1.03,
+    -9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    9.495,
+    1.03,
+    -9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    9,
+    2.095,
+    -9.1
+   ],
+   "s": [
+    1.06,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    16.105,
+    1.03,
+    -9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    17.095,
+    1.03,
+    -9.1
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    16.6,
+    2.095,
+    -9.1
+   ],
+   "s": [
+    1.06,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    2.505,
+    1.03,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    3.495,
+    1.03,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    3,
+    2.095,
+    -11.5
+   ],
+   "s": [
+    1.06,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    9.905,
+    1.03,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    10.895,
+    1.03,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.06,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    10.4,
+    2.095,
+    -11.5
+   ],
+   "s": [
+    1.06,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    14.365,
+    1.15,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.3,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame",
+   "p": [
+    16.035,
+    1.15,
+    -11.5
+   ],
+   "s": [
+    0.07,
+    2.3,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "box",
+   "n": "door frame top",
+   "p": [
+    15.2,
+    2.335,
+    -11.5
+   ],
+   "s": [
+    1.74,
+    0.07,
+    0.24
+   ],
+   "m": "trim"
+  },
+  {
+   "t": "cyl",
+   "n": "cable tray",
+   "p": [
+    9,
+    2.7,
+    -9.45
+   ],
+   "r": 0.09,
+   "h": 17.4,
+   "m": "black",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "cable tray",
+   "p": [
+    9,
+    2.55,
+    -9.5
+   ],
+   "r": 0.06,
+   "h": 17.4,
+   "m": "black",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "gallery conduit",
+   "p": [
+    9,
+    2.75,
+    -11.2
+   ],
+   "r": 0.04,
+   "h": 17.4,
+   "m": "rust",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "oil drum",
+   "p": [
+    5.6,
+    0.45,
+    -11
+   ],
+   "r": 0.29,
+   "h": 0.9,
+   "m": "rust",
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "oil drum",
+   "p": [
+    6.2,
+    0.45,
+    -11
+   ],
+   "r": 0.29,
+   "h": 0.9,
+   "m": "rust",
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "oil drum (fallen)",
+   "p": [
+    12.8,
+    0.29,
+    -9.75
+   ],
+   "r": 0.29,
+   "h": 0.9,
+   "m": "rust",
+   "axis": "x",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cardboard_box_01 (proxy)",
+   "p": [
+    0.6,
+    0.171,
+    -9.55
+   ],
+   "s": [
+    0.388,
+    0.342,
+    0.516
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 30
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    4.5,
+    2.5,
+    -9.26
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    4.5,
+    2.5,
+    -9.305
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    14,
+    2.5,
+    -11.34
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    14,
+    2.5,
+    -11.295
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "battery rack",
+   "p": [
+    2.6,
+    0.5,
+    -13.2
+   ],
+   "s": [
+    3.6,
+    0.04,
+    0.6
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery rack shelf",
+   "p": [
+    2.6,
+    1.1,
+    -13.2
+   ],
+   "s": [
+    3.6,
+    0.04,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "rack upright",
+   "p": [
+    0.9,
+    0.7,
+    -13.2
+   ],
+   "s": [
+    0.05,
+    1.4,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "rack upright",
+   "p": [
+    4.3,
+    0.7,
+    -13.2
+   ],
+   "s": [
+    0.05,
+    1.4,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.4,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.4,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.8,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.8,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.2,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.2,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.6,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.6,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.4,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.4,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.8,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.8,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    4.2,
+    0.69,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    4.2,
+    1.29,
+    -13.2
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery rack",
+   "p": [
+    2.6,
+    0.5,
+    -14.8
+   ],
+   "s": [
+    3.6,
+    0.04,
+    0.6
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery rack shelf",
+   "p": [
+    2.6,
+    1.1,
+    -14.8
+   ],
+   "s": [
+    3.6,
+    0.04,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "rack upright",
+   "p": [
+    0.9,
+    0.7,
+    -14.8
+   ],
+   "s": [
+    0.05,
+    1.4,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "rack upright",
+   "p": [
+    4.3,
+    0.7,
+    -14.8
+   ],
+   "s": [
+    0.05,
+    1.4,
+    0.6
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.4,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.4,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.8,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    1.8,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.2,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.2,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.6,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    2.6,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.4,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.4,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.8,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    3.8,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "cream"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    4.2,
+    0.69,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "battery cell",
+   "p": [
+    4.2,
+    1.29,
+    -14.8
+   ],
+   "s": [
+    0.3,
+    0.34,
+    0.44
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "rack (collision)",
+   "p": [
+    2.6,
+    0.7,
+    -14
+   ],
+   "s": [
+    3.6,
+    1.4,
+    2.2
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "eyewash station",
+   "p": [
+    5.6,
+    1.1,
+    -15.6
+   ],
+   "s": [
+    0.2,
+    0.5,
+    0.4
+   ],
+   "m": "green",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    0.26,
+    2.5,
+    -15.2
+   ],
+   "s": [
+    0.07,
+    0.1,
+    0.22
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    0.305,
+    2.5,
+    -15.2
+   ],
+   "s": [
+    0.012,
+    0.05,
+    0.16
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "diesel engine",
+   "p": [
+    9.3,
+    0.7,
+    -14.6
+   ],
+   "s": [
+    3.2,
+    1.4,
+    1.2
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "engine bed",
+   "p": [
+    9.3,
+    0.08,
+    -14.6
+   ],
+   "s": [
+    3.6,
+    0.16,
+    1.5
+   ],
+   "m": "black",
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "exhaust",
+   "p": [
+    7.9,
+    1.9,
+    -14.6
+   ],
+   "r": 0.12,
+   "h": 1.2,
+   "m": "rust"
+  },
+  {
+   "t": "cyl",
+   "n": "exhaust (to the ceiling)",
+   "p": [
+    7.9,
+    2.6,
+    -14.6
+   ],
+   "r": 0.12,
+   "h": 0.8,
+   "m": "rust"
+  },
+  {
+   "t": "box",
+   "n": "control cabinet",
+   "p": [
+    12.1,
+    1,
+    -13
+   ],
+   "s": [
+    0.5,
+    2,
+    0.9
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "control lamp",
+   "p": [
+    11.84,
+    1.6,
+    -13
+   ],
+   "s": [
+    0.01,
+    0.04,
+    0.04
+   ],
+   "m": "none",
+   "emissive": "#ff5a3a",
+   "emissiveIntensity": 2
+  },
+  {
+   "t": "box",
+   "n": "portable_generator (proxy)",
+   "p": [
+    6.8,
+    0.289,
+    -12.3
+   ],
+   "s": [
+    0.819,
+    0.577,
+    0.564
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "cyl",
+   "n": "fuel drum",
+   "p": [
+    12,
+    0.45,
+    -15.9
+   ],
+   "r": 0.29,
+   "h": 0.9,
+   "m": "rust",
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "fuel drum",
+   "p": [
+    12,
+    0.45,
+    -15.3
+   ],
+   "r": 0.29,
+   "h": 0.9,
+   "m": "rust",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    6.26,
+    2.5,
+    -13.4
+   ],
+   "s": [
+    0.07,
+    0.1,
+    0.22
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    6.305,
+    2.5,
+    -13.4
+   ],
+   "s": [
+    0.012,
+    0.05,
+    0.16
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "workbench",
+   "p": [
+    15.3,
+    0.45,
+    -16
+   ],
+   "s": [
+    2.8,
+    0.9,
+    0.7
+   ],
+   "m": "wood",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "vice",
+   "p": [
+    14.4,
+    0.98,
+    -15.9
+   ],
+   "s": [
+    0.2,
+    0.16,
+    0.16
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "metal_tool_chest (proxy)",
+   "p": [
+    17.4,
+    0.326,
+    -14.6
+   ],
+   "s": [
+    0.685,
+    0.652,
+    0.407
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": -90
+  },
+  {
+   "t": "box",
+   "n": "steel_frame_shelves_03 (proxy)",
+   "p": [
+    13.2,
+    1.156,
+    -14.3
+   ],
+   "s": [
+    2.351,
+    2.312,
+    0.721
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "radio shelf",
+   "p": [
+    17.65,
+    1.08,
+    -12.6
+   ],
+   "s": [
+    0.3,
+    0.03,
+    0.7
+   ],
+   "m": "wood",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    17.74,
+    2.5,
+    -15.6
+   ],
+   "s": [
+    0.07,
+    0.1,
+    0.22
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    17.695,
+    2.5,
+    -15.6
+   ],
+   "s": [
+    0.012,
+    0.05,
+    0.16
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_gallery",
+   "p": [
+    7.6,
+    0.95,
+    -11.11
+   ],
+   "s": [
+    0.9,
+    1.9,
+    0.58
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_battery",
+   "p": [
+    5.51,
+    0.95,
+    -12.4
+   ],
+   "s": [
+    0.58,
+    1.9,
+    0.9
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "cabinet cab_workshop",
+   "p": [
+    13.1,
+    0.95,
+    -12.4
+   ],
+   "s": [
+    0.58,
+    1.9,
+    0.9
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery floor",
+   "p": [
+    9,
+    -0.1,
+    -10.3
+   ],
+   "s": [
+    17.8,
+    0.2,
+    2.4
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery ceiling",
+   "p": [
+    9,
+    3.1,
+    -10.3
+   ],
+   "s": [
+    17.8,
+    0.2,
+    2.4
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    4.32,
+    0.5,
+    -9.15
+   ],
+   "s": [
+    8.44,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    4.32,
+    2,
+    -9.15
+   ],
+   "s": [
+    8.44,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    4.32,
+    0.06,
+    -9.211
+   ],
+   "s": [
+    8.44,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    4.32,
+    1.02,
+    -9.211
+   ],
+   "s": [
+    8.44,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    9,
+    2.53,
+    -9.15
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    12.8,
+    0.5,
+    -9.15
+   ],
+   "s": [
+    6.68,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    12.8,
+    2,
+    -9.15
+   ],
+   "s": [
+    6.68,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    12.8,
+    0.06,
+    -9.211
+   ],
+   "s": [
+    6.68,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    12.8,
+    1.02,
+    -9.211
+   ],
+   "s": [
+    6.68,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    16.6,
+    2.53,
+    -9.15
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    17.48,
+    0.5,
+    -9.15
+   ],
+   "s": [
+    0.84,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall N",
+   "p": [
+    17.48,
+    2,
+    -9.15
+   ],
+   "s": [
+    0.84,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    17.48,
+    0.06,
+    -9.211
+   ],
+   "s": [
+    0.84,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim N",
+   "p": [
+    17.48,
+    1.02,
+    -9.211
+   ],
+   "s": [
+    0.84,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    1.32,
+    0.5,
+    -11.45
+   ],
+   "s": [
+    2.44,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    1.32,
+    2,
+    -11.45
+   ],
+   "s": [
+    2.44,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    1.32,
+    0.06,
+    -11.389
+   ],
+   "s": [
+    2.44,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    1.32,
+    1.02,
+    -11.389
+   ],
+   "s": [
+    2.44,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    3,
+    2.53,
+    -11.45
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    6.7,
+    0.5,
+    -11.45
+   ],
+   "s": [
+    6.48,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    6.7,
+    2,
+    -11.45
+   ],
+   "s": [
+    6.48,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    6.7,
+    0.06,
+    -11.389
+   ],
+   "s": [
+    6.48,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    6.7,
+    1.02,
+    -11.389
+   ],
+   "s": [
+    6.48,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    10.4,
+    2.53,
+    -11.45
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    12.63,
+    0.5,
+    -11.45
+   ],
+   "s": [
+    3.54,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    12.63,
+    2,
+    -11.45
+   ],
+   "s": [
+    3.54,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    12.63,
+    0.06,
+    -11.389
+   ],
+   "s": [
+    3.54,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    12.63,
+    1.02,
+    -11.389
+   ],
+   "s": [
+    3.54,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    15.2,
+    2.65,
+    -11.45
+   ],
+   "s": [
+    1.6,
+    0.7,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    16.95,
+    0.5,
+    -11.45
+   ],
+   "s": [
+    1.9,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall S",
+   "p": [
+    16.95,
+    2,
+    -11.45
+   ],
+   "s": [
+    1.9,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    16.95,
+    0.06,
+    -11.389
+   ],
+   "s": [
+    1.9,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim S",
+   "p": [
+    16.95,
+    1.02,
+    -11.389
+   ],
+   "s": [
+    1.9,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall E",
+   "p": [
+    17.85,
+    0.5,
+    -10.3
+   ],
+   "s": [
+    0.1,
+    1,
+    2.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall E",
+   "p": [
+    17.85,
+    2,
+    -10.3
+   ],
+   "s": [
+    0.1,
+    2,
+    2.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim E",
+   "p": [
+    17.789,
+    0.06,
+    -10.3
+   ],
+   "s": [
+    0.02,
+    0.12,
+    2.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim E",
+   "p": [
+    17.789,
+    1.02,
+    -10.3
+   ],
+   "s": [
+    0.024,
+    0.045,
+    2.4
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall W",
+   "p": [
+    0.15,
+    0.5,
+    -10.3
+   ],
+   "s": [
+    0.1,
+    1,
+    2.4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery wall W",
+   "p": [
+    0.15,
+    2,
+    -10.3
+   ],
+   "s": [
+    0.1,
+    2,
+    2.4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim W",
+   "p": [
+    0.211,
+    0.06,
+    -10.3
+   ],
+   "s": [
+    0.02,
+    0.12,
+    2.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "south gallery trim W",
+   "p": [
+    0.211,
+    1.02,
+    -10.3
+   ],
+   "s": [
+    0.024,
+    0.045,
+    2.4
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room floor",
+   "p": [
+    3,
+    -0.1,
+    -14
+   ],
+   "s": [
+    5.8,
+    0.2,
+    5
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room ceiling",
+   "p": [
+    3,
+    3.1,
+    -14
+   ],
+   "s": [
+    5.8,
+    0.2,
+    5
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall N",
+   "p": [
+    1.32,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    2.44,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall N",
+   "p": [
+    1.32,
+    2,
+    -11.55
+   ],
+   "s": [
+    2.44,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room trim N",
+   "p": [
+    1.32,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    2.44,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room trim N",
+   "p": [
+    1.32,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    2.44,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room wall N",
+   "p": [
+    3,
+    2.53,
+    -11.55
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall N",
+   "p": [
+    4.68,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    2.44,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall N",
+   "p": [
+    4.68,
+    2,
+    -11.55
+   ],
+   "s": [
+    2.44,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room trim N",
+   "p": [
+    4.68,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    2.44,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room trim N",
+   "p": [
+    4.68,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    2.44,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room wall S",
+   "p": [
+    3,
+    0.5,
+    -16.45
+   ],
+   "s": [
+    5.8,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall S",
+   "p": [
+    3,
+    2,
+    -16.45
+   ],
+   "s": [
+    5.8,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room trim S",
+   "p": [
+    3,
+    0.06,
+    -16.389
+   ],
+   "s": [
+    5.8,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room trim S",
+   "p": [
+    3,
+    1.02,
+    -16.389
+   ],
+   "s": [
+    5.8,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room wall E",
+   "p": [
+    5.85,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall E",
+   "p": [
+    5.85,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room trim E",
+   "p": [
+    5.789,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room trim E",
+   "p": [
+    5.789,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room wall W",
+   "p": [
+    0.15,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room wall W",
+   "p": [
+    0.15,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "battery room trim W",
+   "p": [
+    0.211,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "battery room trim W",
+   "p": [
+    0.211,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room floor",
+   "p": [
+    9.3,
+    -0.1,
+    -14
+   ],
+   "s": [
+    6.4,
+    0.2,
+    5
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room ceiling",
+   "p": [
+    9.3,
+    3.1,
+    -14
+   ],
+   "s": [
+    6.4,
+    0.2,
+    5
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall N",
+   "p": [
+    8.02,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    3.84,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall N",
+   "p": [
+    8.02,
+    2,
+    -11.55
+   ],
+   "s": [
+    3.84,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room trim N",
+   "p": [
+    8.02,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    3.84,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room trim N",
+   "p": [
+    8.02,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    3.84,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room wall N",
+   "p": [
+    10.4,
+    2.53,
+    -11.55
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall N",
+   "p": [
+    11.68,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    1.64,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall N",
+   "p": [
+    11.68,
+    2,
+    -11.55
+   ],
+   "s": [
+    1.64,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room trim N",
+   "p": [
+    11.68,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    1.64,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room trim N",
+   "p": [
+    11.68,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    1.64,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room wall S",
+   "p": [
+    9.3,
+    0.5,
+    -16.45
+   ],
+   "s": [
+    6.4,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall S",
+   "p": [
+    9.3,
+    2,
+    -16.45
+   ],
+   "s": [
+    6.4,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room trim S",
+   "p": [
+    9.3,
+    0.06,
+    -16.389
+   ],
+   "s": [
+    6.4,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room trim S",
+   "p": [
+    9.3,
+    1.02,
+    -16.389
+   ],
+   "s": [
+    6.4,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room wall E",
+   "p": [
+    12.45,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall E",
+   "p": [
+    12.45,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room trim E",
+   "p": [
+    12.389,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room trim E",
+   "p": [
+    12.389,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room wall W",
+   "p": [
+    6.15,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room wall W",
+   "p": [
+    6.15,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "generator room trim W",
+   "p": [
+    6.211,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "generator room trim W",
+   "p": [
+    6.211,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop floor",
+   "p": [
+    15.3,
+    -0.1,
+    -14
+   ],
+   "s": [
+    5.2,
+    0.2,
+    5
+   ],
+   "m": "concrete",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop ceiling",
+   "p": [
+    15.3,
+    3.1,
+    -14
+   ],
+   "s": [
+    5.2,
+    0.2,
+    5
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall N",
+   "p": [
+    13.55,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    1.7,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall N",
+   "p": [
+    13.55,
+    2,
+    -11.55
+   ],
+   "s": [
+    1.7,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop trim N",
+   "p": [
+    13.55,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    1.7,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop trim N",
+   "p": [
+    13.55,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    1.7,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop wall N",
+   "p": [
+    15.2,
+    2.65,
+    -11.55
+   ],
+   "s": [
+    1.6,
+    0.7,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall N",
+   "p": [
+    16.95,
+    0.5,
+    -11.55
+   ],
+   "s": [
+    1.9,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall N",
+   "p": [
+    16.95,
+    2,
+    -11.55
+   ],
+   "s": [
+    1.9,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop trim N",
+   "p": [
+    16.95,
+    0.06,
+    -11.611
+   ],
+   "s": [
+    1.9,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop trim N",
+   "p": [
+    16.95,
+    1.02,
+    -11.611
+   ],
+   "s": [
+    1.9,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop wall S",
+   "p": [
+    15.3,
+    0.5,
+    -16.45
+   ],
+   "s": [
+    5.2,
+    1,
+    0.1
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall S",
+   "p": [
+    15.3,
+    2,
+    -16.45
+   ],
+   "s": [
+    5.2,
+    2,
+    0.1
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop trim S",
+   "p": [
+    15.3,
+    0.06,
+    -16.389
+   ],
+   "s": [
+    5.2,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop trim S",
+   "p": [
+    15.3,
+    1.02,
+    -16.389
+   ],
+   "s": [
+    5.2,
+    0.045,
+    0.024
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop wall E",
+   "p": [
+    17.85,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall E",
+   "p": [
+    17.85,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop trim E",
+   "p": [
+    17.789,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop trim E",
+   "p": [
+    17.789,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop wall W",
+   "p": [
+    12.75,
+    0.5,
+    -14
+   ],
+   "s": [
+    0.1,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop wall W",
+   "p": [
+    12.75,
+    2,
+    -14
+   ],
+   "s": [
+    0.1,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "workshop trim W",
+   "p": [
+    12.811,
+    0.06,
+    -14
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "workshop trim W",
+   "p": [
+    12.811,
+    1.02,
+    -14
+   ],
+   "s": [
+    0.024,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  }
+ ],
+ "models": [
+  {
+   "id": "metal_office_desk",
+   "p": [
+    5,
+    0,
+    -8.505
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_office_desk",
+   "p": [
+    12,
+    0,
+    8.505
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_office_desk",
+   "p": [
+    19,
+    0,
+    -8.505
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_office_desk",
+   "p": [
+    2.4,
+    0,
+    8.305
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "SchoolChair_01",
+   "p": [
+    2.4,
+    0,
+    7.5
+   ],
+   "yaw": 190,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "desk_lamp_arm_01",
+   "p": [
+    1.685,
+    0.875,
+    8.566
+   ],
+   "yaw": 200,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 2,
+   "shadow": true
+  },
+  {
+   "id": "portable_cassette_player",
+   "p": [
+    3.125,
+    0.848,
+    8.404
+   ],
+   "yaw": 170,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "metal_office_desk",
+   "p": [
+    23.295,
+    0,
+    0
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "vintage_radio_transceiver",
+   "p": [
+    0.45,
+    1.115,
+    -5.45
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "vintage_radio_transceiver",
+   "p": [
+    23.55,
+    1.115,
+    6.45
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "korean_fire_extinguisher_01",
+   "p": [
+    0.56,
+    0,
+    3
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "old_military_crate",
+   "p": [
+    10.036,
+    0,
+    -7.424
+   ],
+   "yaw": 10,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "power_box_01",
+   "p": [
+    6.445,
+    1.75,
+    9.11
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "portable_generator",
+   "p": [
+    1,
+    0,
+    -2.505
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "steel_frame_shelves_03",
+   "p": [
+    5.032,
+    0,
+    8.622
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_tool_chest",
+   "p": [
+    21.274,
+    -0.001,
+    -8.613
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "utility_box_01",
+   "p": [
+    0.444,
+    0,
+    5.5
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "utility_box_01",
+   "p": [
+    0.444,
+    0,
+    -6.6
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "cardboard_box_01",
+   "p": [
+    11.189,
+    0.007,
+    -8.531
+   ],
+   "yaw": 18,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "cardboard_box_01",
+   "p": [
+    11.225,
+    0.342,
+    -8.553
+   ],
+   "yaw": -10,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "retro_multimeter",
+   "p": [
+    12.661,
+    0.79,
+    8.515
+   ],
+   "yaw": 170,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "television_02",
+   "p": [
+    5.652,
+    0.79,
+    -8.647
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "cardboard_box_01",
+   "p": [
+    0.583,
+    0.007,
+    -9.578
+   ],
+   "yaw": 30,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "korean_fire_extinguisher_01",
+   "p": [
+    17.56,
+    0,
+    -10.3
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "portable_generator",
+   "p": [
+    6.8,
+    0,
+    -12.305
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_tool_chest",
+   "p": [
+    17.406,
+    -0.001,
+    -14.573
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "steel_frame_shelves_03",
+   "p": [
+    13.198,
+    0,
+    -14.169
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "retro_multimeter",
+   "p": [
+    16.201,
+    0.9,
+    -16.075
+   ],
+   "yaw": 20,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "vintage_radio_transceiver",
+   "p": [
+    17.69,
+    1.095,
+    -12.55
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    3,
+    2.998,
+    -10.3
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    9,
+    2.998,
+    -10.3
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    15,
+    2.998,
+    -10.3
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    3,
+    2.998,
+    -14
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    9.3,
+    2.998,
+    -13
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    15.3,
+    2.998,
+    -14
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  }
+ ],
+ "zones": [
+  {
+   "id": "hall",
+   "min": [
+    0.2,
+    -9
+   ],
+   "max": [
+    24,
+    9
+   ],
+   "via": null
+  },
+  {
+   "id": "vestibule",
+   "min": [
+    -3,
+    -1
+   ],
+   "max": [
+    0.2,
+    1
+   ],
+   "via": null
+  },
+  {
+   "id": "gallery",
+   "min": [
+    0.2,
+    -11.5
+   ],
+   "max": [
+    17.8,
+    -9
+   ],
+   "via": null,
+   "noHub": true,
+   "links": [
+    {
+     "to": "hall",
+     "door": "door_gallery_w"
+    },
+    {
+     "to": "hall",
+     "door": "door_gallery_e"
+    }
+   ]
+  },
+  {
+   "id": "battery",
+   "min": [
+    0.2,
+    -16.4
+   ],
+   "max": [
+    5.8,
+    -11.5
+   ],
+   "via": null,
+   "noHub": true,
+   "links": [
+    {
+     "to": "gallery",
+     "door": "door_battery"
+    }
+   ]
+  },
+  {
+   "id": "generator",
+   "min": [
+    6.2,
+    -16.4
+   ],
+   "max": [
+    12.4,
+    -11.5
+   ],
+   "via": null,
+   "noHub": true,
+   "links": [
+    {
+     "to": "gallery",
+     "door": "door_generator"
+    }
+   ]
+  },
+  {
+   "id": "workshop",
+   "min": [
+    12.8,
+    -16.4
+   ],
+   "max": [
+    17.8,
+    -11.5
+   ],
+   "via": null,
+   "noHub": true,
+   "links": [
+    {
+     "to": "gallery",
+     "door": null
+    }
+   ]
+  }
+ ],
+ "entities": {
+  "doors": [
+   {
+    "id": "door_mast",
+    "hinge": [
+     22.045,
+     0,
+     9.1
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": -95,
+    "m": "metal",
+    "locked": true
+   },
+   {
+    "id": "door_cage",
+    "hinge": [
+     20.4,
+     0,
+     0.455
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.05,
+    "openYawDeg": 95,
+    "m": "metal",
+    "baseYawDeg": 90,
+    "locked": true,
+    "flag": "cageOpen",
+    "lockedText": "hud.cageLocked"
+   },
+   {
+    "id": "door_gallery_w",
+    "hinge": [
+     8.545,
+     0,
+     -9.1
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": 95,
+    "m": "metal"
+   },
+   {
+    "id": "door_gallery_e",
+    "hinge": [
+     16.145,
+     0,
+     -9.1
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": 95,
+    "m": "metal"
+   },
+   {
+    "id": "door_battery",
+    "hinge": [
+     2.545,
+     0,
+     -11.5
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": 95,
+    "m": "metal"
+   },
+   {
+    "id": "door_generator",
+    "hinge": [
+     9.945,
+     0,
+     -11.5
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": 95,
+    "m": "metal"
+   }
+  ],
+  "hidingSpots": [
+   {
+    "id": "cab_sw",
+    "kind": "locker",
+    "at": [
+     2.6,
+     1.25,
+     -8.370000000000001
+    ],
+    "eye": [
+     2.6,
+     1.52,
+     -8.65
+    ],
+    "yawDeg": 180,
+    "exit": [
+     2.6,
+     0.05,
+     -7.860000000000001
+    ]
+   },
+   {
+    "id": "cab_n1",
+    "kind": "locker",
+    "at": [
+     8.4,
+     1.25,
+     8.370000000000001
+    ],
+    "eye": [
+     8.4,
+     1.52,
+     8.65
+    ],
+    "yawDeg": 0,
+    "exit": [
+     8.4,
+     0.05,
+     7.860000000000001
+    ]
+   },
+   {
+    "id": "cab_n2",
+    "kind": "locker",
+    "at": [
+     16.6,
+     1.25,
+     8.370000000000001
+    ],
+    "eye": [
+     16.6,
+     1.52,
+     8.65
+    ],
+    "yawDeg": 0,
+    "exit": [
+     16.6,
+     0.05,
+     7.860000000000001
+    ]
+   },
+   {
+    "id": "cab_s",
+    "kind": "locker",
+    "at": [
+     14.6,
+     1.25,
+     -8.370000000000001
+    ],
+    "eye": [
+     14.6,
+     1.52,
+     -8.65
+    ],
+    "yawDeg": 180,
+    "exit": [
+     14.6,
+     0.05,
+     -7.860000000000001
+    ]
+   },
+   {
+    "id": "cab_gallery",
+    "kind": "locker",
+    "at": [
+     7.6,
+     1.25,
+     -10.77
+    ],
+    "eye": [
+     7.6,
+     1.52,
+     -11.049999999999999
+    ],
+    "yawDeg": 180,
+    "exit": [
+     7.6,
+     0.05,
+     -10.26
+    ]
+   },
+   {
+    "id": "cab_battery",
+    "kind": "locker",
+    "at": [
+     5.17,
+     1.25,
+     -12.4
+    ],
+    "eye": [
+     5.45,
+     1.52,
+     -12.4
+    ],
+    "yawDeg": 90,
+    "exit": [
+     4.66,
+     0.05,
+     -12.4
+    ]
+   },
+   {
+    "id": "cab_workshop",
+    "kind": "locker",
+    "at": [
+     13.44,
+     1.25,
+     -12.4
+    ],
+    "eye": [
+     13.16,
+     1.52,
+     -12.4
+    ],
+    "yawDeg": -90,
+    "exit": [
+     13.95,
+     0.05,
+     -12.4
+    ]
+   }
+  ],
+  "pickups": [
+   {
+    "id": "tape_T14",
+    "item": "tape:T14",
+    "p": [
+     2.9,
+     0.802,
+     8.1
+    ],
+    "shape": "tape"
+   },
+   {
+    "id": "tape_T15",
+    "item": "tape:T15",
+    "p": [
+     11.55,
+     0.802,
+     8.3
+    ],
+    "shape": "tape"
+   }
+  ],
+  "readables": [
+   {
+    "id": "N18",
+    "kind": "note",
+    "at": [
+     2,
+     0.794,
+     8.15
+    ],
+    "size": [
+     0.21,
+     0.26
+    ],
+    "yawDeg": 185
+   },
+   {
+    "id": "N19",
+    "kind": "note",
+    "at": [
+     4.5,
+     0.794,
+     -8.35
+    ],
+    "size": [
+     0.21,
+     0.3
+    ],
+    "yawDeg": 8
+   },
+   {
+    "id": "N20",
+    "kind": "note",
+    "at": [
+     23.15,
+     0.794,
+     -0.25
+    ],
+    "size": [
+     0.14,
+     0.14
+    ],
+    "yawDeg": 95
+   }
+  ],
+  "radios": [
+   {
+    "id": "radio_workshop",
+    "at": [
+     17.55,
+     1.3,
+     -12.6
+    ]
+   },
+   {
+    "id": "radio_w",
+    "at": [
+     0.38,
+     1.3,
+     -5.5
+    ]
+   },
+   {
+    "id": "radio_e",
+    "at": [
+     23.62,
+     1.3,
+     6.5
+    ]
+   }
+  ],
+  "consoles": [
+   {
+    "id": "console_low",
+    "band": "LOW",
+    "at": [
+     5,
+     0.99,
+     -8.45
+    ],
+    "yawDeg": 0,
+    "screen": [
+     4.94,
+     1.03,
+     -8.4678
+    ],
+    "dial": [
+     5.18,
+     0.9500000000000001,
+     -8.48
+    ],
+    "face": 1
+   },
+   {
+    "id": "console_mid",
+    "band": "MID",
+    "at": [
+     12,
+     0.99,
+     8.45
+    ],
+    "yawDeg": 180,
+    "screen": [
+     11.94,
+     1.03,
+     8.4678
+    ],
+    "dial": [
+     12.18,
+     0.9500000000000001,
+     8.48
+    ],
+    "face": -1
+   },
+   {
+    "id": "console_high",
+    "band": "HIGH",
+    "at": [
+     19,
+     0.99,
+     -8.45
+    ],
+    "yawDeg": 0,
+    "screen": [
+     18.94,
+     1.03,
+     -8.4678
+    ],
+    "dial": [
+     19.18,
+     0.9500000000000001,
+     -8.48
+    ],
+    "face": 1
+   }
+  ],
+  "mainConsole": {
+   "deck": [
+    23.1,
+    0.91,
+    0.55
+   ],
+   "reel": [
+    23.2,
+    1.45,
+    -1.7
+   ],
+   "yawDeg": -90
+  },
+  "points": {
+   "titleCamera": [
+    3,
+    0,
+    -2.3
+   ],
+   "mast": [
+    22.5,
+    1.6,
+    8.2
+   ],
+   "cageDoor": [
+    19.4,
+    1.6,
+    0
+   ],
+   "renn": [
+    2.4,
+    1.4,
+    7.6
+   ],
+   "deck": [
+    23.1,
+    1,
+    0.55
+   ],
+   "reel": [
+    23.2,
+    1.45,
+    -1.7
+   ],
+   "low": [
+    5,
+    1,
+    -8.3
+   ],
+   "mid": [
+    12,
+    1,
+    8.3
+   ],
+   "high": [
+    19,
+    1,
+    -8.3
+   ]
+  },
+  "triggers": [
+   {
+    "id": "hall",
+    "min": [
+     0.3,
+     -1.2
+    ],
+    "max": [
+     2.2,
+     1.2
+    ]
+   },
+   {
+    "id": "cage",
+    "min": [
+     20.7,
+     -2.5
+    ],
+    "max": [
+     23.8,
+     2.5
+    ]
+   }
+  ],
+  "checkpoints": [
+   {
+    "id": "cp4_start",
+    "min": [
+     -3,
+     0,
+     -1
+    ],
+    "max": [
+     0.2,
+     3,
+     1
+    ],
+    "spawn": {
+     "x": -2.2,
+     "y": 0.05,
+     "z": 0,
+     "yawDeg": -90
+    }
+   },
+   {
+    "id": "cp4_cage",
+    "min": [
+     20.7,
+     0,
+     -2.5
+    ],
+    "max": [
+     23.8,
+     3,
+     2.5
+    ],
+    "spawn": {
+     "x": 21.2,
+     "y": 0.05,
+     "z": 0,
+     "yawDeg": -90
+    }
+   },
+   {
+    "id": "cp4_gallery",
+    "min": [
+     8,
+     0,
+     -11.4
+    ],
+    "max": [
+     12,
+     3,
+     -9.2
+    ],
+    "spawn": {
+     "x": 10,
+     "y": 0.05,
+     "z": -10.3,
+     "yawDeg": 90
+    }
+   }
+  ],
+  "listener": {
+   "spawn": [
+    22.5,
+    8.2
+   ],
+   "entrances": [
+    [
+     22.5,
+     8.2
+    ],
+    [
+     1.3,
+     -8.3
+    ],
+    [
+     1.4,
+     -10.6
+    ]
+   ],
+   "patrol": [
+    [
+     10,
+     -2.3
+    ],
+    [
+     4,
+     -6.8
+    ],
+    [
+     12,
+     6.8
+    ],
+    [
+     19,
+     -6.8
+    ],
+    [
+     18.6,
+     0
+    ],
+    [
+     2.6,
+     0
+    ],
+    [
+     16,
+     2.3
+    ],
+    [
+     5,
+     6.8
+    ],
+    [
+     17,
+     -2.3
+    ],
+    [
+     10,
+     2.3
+    ],
+    [
+     20.5,
+     6.5
+    ],
+    [
+     9,
+     -10.3
+    ],
+    [
+     3,
+     -10.3
+    ],
+    [
+     3,
+     -12.1
+    ],
+    [
+     10.4,
+     -12.6
+    ],
+    [
+     15.2,
+     -14
+    ],
+    [
+     16.6,
+     -10.3
+    ]
+   ],
+   "nav": {
+    "minX": -3.4,
+    "maxX": 24.4,
+    "minZ": -16.8,
+    "maxZ": 9.4
+   }
+  },
+  "apparitions": [
+   {
+    "p": [
+     16,
+     0,
+     6.8
+    ],
+    "yawDeg": 180
+   },
+   {
+    "p": [
+     3.2,
+     3.43,
+     -8.4
+    ],
+    "yawDeg": 0
+   },
+   {
+    "p": [
+     19.6,
+     0,
+     3.4
+    ],
+    "yawDeg": -90
+   }
+  ],
+  "soundSpots": {
+   "far": [
+    [
+     12,
+     1.4,
+     16
+    ],
+    [
+     12,
+     1.4,
+     -16
+    ],
+    [
+     30,
+     1.4,
+     0
+    ],
+    [
+     -8,
+     1.4,
+     0
+    ]
+   ],
+   "above": [
+    [
+     8,
+     6.8,
+     0
+    ],
+    [
+     16,
+     6.8,
+     0
+    ]
+   ],
+   "knock": [
+    [
+     22.5,
+     1.3,
+     9
+    ],
+    [
+     1.3,
+     1.3,
+     -9
+    ],
+    [
+     -3,
+     1.3,
+     0
+    ]
+   ],
+   "radio": [
+    0.38,
+    1.2,
+    -5.5
+   ]
+  },
+  "dressing": [
+   {
+    "tex": "sign_hall",
+    "at": [
+     0.206,
+     3,
+     2.2
+    ],
+    "yawDeg": 90,
+    "size": [
+     0.9,
+     0.225
+    ]
+   },
+   {
+    "tex": "sign_main",
+    "at": [
+     20.369999999999997,
+     3.25,
+     0
+    ],
+    "yawDeg": -90,
+    "size": [
+     0.8,
+     0.2
+    ]
+   },
+   {
+    "tex": "sign_mast",
+    "at": [
+     21.6,
+     1.6,
+     8.994
+    ],
+    "yawDeg": 180,
+    "size": [
+     0.5,
+     0.125
+    ]
+   },
+   {
+    "tex": "wall_ask",
+    "at": [
+     2.4,
+     1.75,
+     8.994
+    ],
+    "yawDeg": 180,
+    "size": [
+     1.2,
+     0.56
+    ],
+    "decal": true
+   },
+   {
+    "tex": "wall_onetrue",
+    "at": [
+     23.994,
+     1.8,
+     1.5
+    ],
+    "yawDeg": -90,
+    "size": [
+     0.9,
+     0.42
+    ],
+    "decal": true
+   },
+   {
+    "tex": "sign_low",
+    "at": [
+     5,
+     2,
+     -8.994
+    ],
+    "yawDeg": 0,
+    "size": [
+     0.5,
+     0.125
+    ]
+   },
+   {
+    "tex": "sign_mid",
+    "at": [
+     12,
+     2,
+     8.994
+    ],
+    "yawDeg": 180,
+    "size": [
+     0.5,
+     0.125
+    ]
+   },
+   {
+    "tex": "sign_high",
+    "at": [
+     19,
+     2,
+     -8.994
+    ],
+    "yawDeg": 0,
+    "size": [
+     0.5,
+     0.125
+    ]
+   }
+  ]
+ }
+}

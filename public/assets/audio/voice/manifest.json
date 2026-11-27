@@ -1,0 +1,424 @@
+{
+ "tape_T02": {
+  "duration": 21.81,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "LASKO",
+    "text": "Night log. Lasko. Twenty-eighth of October, ten past two.",
+    "start": 0.7,
+    "end": 4.75
+   },
+   {
+    "speaker": "LASKO",
+    "text": "There's a carrier on five-one-seven-zero. That band has been dead for twenty years.",
+    "start": 5.3,
+    "end": 10.61
+   },
+   {
+    "speaker": "LASKO",
+    "text": "And there's a voice under it.",
+    "start": 11.16,
+    "end": 12.79
+   },
+   {
+    "speaker": "LASKO",
+    "text": "It's repeating what I say in this room. Word for word. In my voice.",
+    "start": 13.34,
+    "end": 17.71
+   },
+   {
+    "speaker": "LASKO",
+    "text": "I'm logging it as an echo. It isn't an echo.",
+    "start": 18.26,
+    "end": 21.21
+   }
+  ]
+ },
+ "tape_T03": {
+  "duration": 4.88,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "YOUR VOICE",
+    "text": "Hello? Is somebody on this floor?",
+    "start": 0.7,
+    "end": 2.52
+   },
+   {
+    "speaker": "A MAN",
+    "text": "Somebody is.",
+    "start": 3.07,
+    "end": 4.28
+   }
+  ]
+ },
+ "tape_T04": {
+  "duration": 25.97,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "RENN",
+    "text": "Renn. Third of November.",
+    "start": 0.7,
+    "end": 2.71
+   },
+   {
+    "speaker": "RENN",
+    "text": "I've locked my office. The code is the day this station went on air.",
+    "start": 3.26,
+    "end": 8.24
+   },
+   {
+    "speaker": "RENN",
+    "text": "It's on the brass plaque in reception, if anyone forgets.",
+    "start": 8.79,
+    "end": 12.91
+   },
+   {
+    "speaker": "RENN",
+    "text": "Nobody reports the signal to the Authority.",
+    "start": 13.46,
+    "end": 16.94
+   },
+   {
+    "speaker": "RENN",
+    "text": "Last night it spoke to me in my wife's voice. Ellen's been dead since March.",
+    "start": 17.49,
+    "end": 23.03
+   },
+   {
+    "speaker": "RENN",
+    "text": "I need to hear it again.",
+    "start": 23.58,
+    "end": 25.37
+   }
+  ]
+ },
+ "tape_T05": {
+  "duration": 19.55,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "OKONJO",
+    "text": "Okonjo. Ninth of November.",
+    "start": 0.7,
+    "end": 2.59
+   },
+   {
+    "speaker": "OKONJO",
+    "text": "It doesn't just copy us any more. It answers.",
+    "start": 3.14,
+    "end": 5.91
+   },
+   {
+    "speaker": "OKONJO",
+    "text": "Last night Gideon heard Ilse calling him from the east corridor. Ilse was asleep in the bunk room.",
+    "start": 6.46,
+    "end": 11.7
+   },
+   {
+    "speaker": "OKONJO",
+    "text": "Gideon went to see what she wanted. We have not found him.",
+    "start": 12.25,
+    "end": 15.36
+   },
+   {
+    "speaker": "OKONJO",
+    "text": "If you hear someone you know calling you in the dark, do not answer.",
+    "start": 15.91,
+    "end": 18.95
+   }
+  ]
+ },
+ "mara_intro1": {
+  "duration": 2.98,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "Halden Ridge. Seven years of nobody.",
+    "start": 0.05,
+    "end": 2.57
+   }
+  ]
+ },
+ "mara_intro2": {
+  "duration": 2.36,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "Power first. Then I find you.",
+    "start": 0.05,
+    "end": 1.95
+   }
+  ]
+ },
+ "mara_hello": {
+  "duration": 2.43,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "Hello? Is somebody on this floor?",
+    "start": 0.05,
+    "end": 2.02
+   }
+  ]
+ },
+ "mara_myvoice": {
+  "duration": 2.93,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "That's my voice. It's been listening to me.",
+    "start": 0.05,
+    "end": 2.52
+   }
+  ]
+ },
+ "mara_power": {
+  "duration": 2.42,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "Lights. And the lock on the stairs.",
+    "start": 0.05,
+    "end": 2.01
+   }
+  ]
+ },
+ "lure_somebody": {
+  "duration": 3.55,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "Somebody is.",
+    "start": 0.9,
+    "end": 2.3
+   }
+  ]
+ },
+ "lure_hello": {
+  "duration": 4.58,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "Hello? Is somebody on this floor?",
+    "start": 0.9,
+    "end": 3.32
+   }
+  ]
+ },
+ "lure_nightlog": {
+  "duration": 4.79,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "Night log. Night log, Lasko.",
+    "start": 0.9,
+    "end": 3.53
+   }
+  ]
+ },
+ "lure_supper": {
+  "duration": 3.52,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "What's for supper?",
+    "start": 0.9,
+    "end": 2.26
+   }
+  ]
+ },
+ "lure_notme": {
+  "duration": 3.5,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "It isn't me.",
+    "start": 0.9,
+    "end": 2.24
+   }
+  ]
+ },
+ "lure_mara": {
+  "duration": 3.25,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "Mara?",
+    "start": 0.9,
+    "end": 1.99
+   }
+  ]
+ },
+ "lure_askagain": {
+  "duration": 3.92,
+  "fx": "mimic",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "THE VOICE",
+    "text": "Ask me again.",
+    "start": 0.9,
+    "end": 2.67
+   }
+  ]
+ },
+ "cine_toby_87a": {
+  "duration": 4.19,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "TOBY",
+    "text": "Mara. It's the nineteenth. I'm the last one left.",
+    "start": 0.05,
+    "end": 3.78
+   }
+  ]
+ },
+ "cine_toby_87b": {
+  "duration": 1.49,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "TOBY",
+    "text": "It's here.",
+    "start": 0.05,
+    "end": 1.08
+   }
+  ]
+ },
+ "cine_toby_lure": {
+  "duration": 11.55,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "TOBY",
+    "text": "Mara. It's me. It's Toby.",
+    "start": 0.7,
+    "end": 3.34
+   },
+   {
+    "speaker": "TOBY",
+    "text": "I'm still up here. I know how that sounds.",
+    "start": 4.19,
+    "end": 7.67
+   },
+   {
+    "speaker": "TOBY",
+    "text": "Come and get me. Please.",
+    "start": 8.52,
+    "end": 10.95
+   }
+  ]
+ },
+ "cine_toby_warning": {
+  "duration": 12.33,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "TOBY",
+    "text": "If you're hearing this, I'm already gone.",
+    "start": 0.7,
+    "end": 3.21
+   },
+   {
+    "speaker": "TOBY",
+    "text": "Whatever calls you in my voice, it isn't me.",
+    "start": 3.56,
+    "end": 6.37
+   },
+   {
+    "speaker": "TOBY",
+    "text": "It can't see. It hears.",
+    "start": 6.72,
+    "end": 8.61
+   },
+   {
+    "speaker": "TOBY",
+    "text": "Don't come. And if you do, don't make a sound.",
+    "start": 8.96,
+    "end": 11.73
+   }
+  ]
+ },
+ "cine_radio": {
+  "duration": 5.94,
+  "fx": "tape",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "RADIO",
+    "text": "The pass road to Halden Ridge remains closed tonight, with more heavy snow to come.",
+    "start": 0.7,
+    "end": 5.34
+   }
+  ]
+ },
+ "cine_mara_drive": {
+  "duration": 2.56,
+  "fx": "live",
+  "placeholder": true,
+  "voice": "ai:kokoro",
+  "lines": [
+   {
+    "speaker": "MARA",
+    "text": "Seven years, Toby. I'm coming.",
+    "start": 0.05,
+    "end": 2.15
+   }
+  ]
+ }
+}

@@ -1,0 +1,1281 @@
+{
+ "opening": {
+  "id": "opening",
+  "skippable": true,
+  "skipAnytime": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "none"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   },
+   {
+    "t": 0.2,
+    "do": "event",
+    "name": "shot",
+    "arg": "station87"
+   },
+   {
+    "t": 0.8,
+    "do": "event",
+    "name": "caption",
+    "arg": "4.2|^Halden Ridge Monitoring Station|^19 December 1987"
+   },
+   {
+    "t": 5.4,
+    "do": "fade",
+    "to": 0,
+    "dur": 3
+   },
+   {
+    "t": 6,
+    "do": "sound",
+    "id": "static",
+    "at": "radio",
+    "gain": 0.6
+   },
+   {
+    "t": 7.6,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_toby_87a"
+   },
+   {
+    "t": 13,
+    "do": "sound",
+    "id": "doorSlow",
+    "at": "cineDoor",
+    "gain": 1.2
+   },
+   {
+    "t": 13.4,
+    "do": "event",
+    "name": "shot",
+    "arg": "station87turn"
+   },
+   {
+    "t": 15.6,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_toby_87b"
+   },
+   {
+    "t": 16.4,
+    "do": "sound",
+    "id": "sting",
+    "gain": 0.7
+   },
+   {
+    "t": 16.6,
+    "do": "event",
+    "name": "torchDies"
+   },
+   {
+    "t": 18.2,
+    "do": "fade",
+    "to": 1,
+    "dur": 0.25
+   },
+   {
+    "t": 18.6,
+    "do": "sound",
+    "id": "switch",
+    "gain": 0.9
+   },
+   {
+    "t": 20,
+    "do": "event",
+    "name": "caption",
+    "arg": "5|That winter, all nine people at Halden Ridge disappeared."
+   },
+   {
+    "t": 25.6,
+    "do": "event",
+    "name": "caption",
+    "arg": "5|The official cause was an avalanche.|No one was ever found."
+   },
+   {
+    "t": 31.2,
+    "do": "event",
+    "name": "shot",
+    "arg": "flatDolly"
+   },
+   {
+    "t": 31.4,
+    "do": "event",
+    "name": "caption",
+    "arg": "3|^February 1994"
+   },
+   {
+    "t": 33,
+    "do": "fade",
+    "to": 0,
+    "dur": 2.5
+   },
+   {
+    "t": 45,
+    "do": "sound",
+    "id": "switch",
+    "gain": 0.7
+   },
+   {
+    "t": 45.2,
+    "do": "event",
+    "name": "shot",
+    "arg": "flatPush"
+   },
+   {
+    "t": 46,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_toby_lure"
+   },
+   {
+    "t": 58.5,
+    "do": "sound",
+    "id": "static",
+    "gain": 0.35
+   },
+   {
+    "t": 59.5,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_toby_warning"
+   },
+   {
+    "t": 74,
+    "do": "sound",
+    "id": "switch",
+    "gain": 0.8
+   },
+   {
+    "t": 75.5,
+    "do": "fade",
+    "to": 1,
+    "dur": 1.5
+   },
+   {
+    "t": 77,
+    "do": "event",
+    "name": "shot",
+    "arg": "road"
+   },
+   {
+    "t": 77.3,
+    "do": "fade",
+    "to": 0,
+    "dur": 2
+   },
+   {
+    "t": 79,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_radio"
+   },
+   {
+    "t": 85.5,
+    "do": "event",
+    "name": "line",
+    "arg": "cine_mara_drive"
+   },
+   {
+    "t": 90,
+    "do": "fade",
+    "to": 1,
+    "dur": 0.8
+   },
+   {
+    "t": 91,
+    "do": "event",
+    "name": "shot",
+    "arg": "gate"
+   },
+   {
+    "t": 91.2,
+    "do": "fade",
+    "to": 0,
+    "dur": 1.6
+   },
+   {
+    "t": 101,
+    "do": "event",
+    "name": "headlightsOff"
+   },
+   {
+    "t": 104,
+    "do": "event",
+    "name": "titleCard"
+   },
+   {
+    "t": 108.5,
+    "do": "fade",
+    "to": 1,
+    "dur": 2.5
+   },
+   {
+    "t": 111.5,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   }
+  ]
+ },
+ "ch1_intro": {
+  "id": "ch1_intro",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   },
+   {
+    "t": 0.4,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "serviceDoor",
+    "gain": 0.7
+   },
+   {
+    "t": 1.4,
+    "do": "fade",
+    "to": 0,
+    "dur": 3
+   },
+   {
+    "t": 2.6,
+    "do": "voice",
+    "id": "mara_hello"
+   },
+   {
+    "t": 2.6,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "Hello? Is somebody on this floor?",
+    "dur": 2.8
+   },
+   {
+    "t": 6.4,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "corridorEast",
+    "gain": 0.35
+   },
+   {
+    "t": 8.2,
+    "do": "voice",
+    "id": "mara_intro2"
+   },
+   {
+    "t": 8.2,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "Power first. Then I find you.",
+    "dur": 2.6
+   },
+   {
+    "t": 11,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch1_walkpast": {
+  "id": "ch1_walkpast",
+  "steps": [
+   {
+    "t": 0,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "corridorEast",
+    "gain": 1.4
+   },
+   {
+    "t": 0.05,
+    "do": "shake",
+    "amount": 0.3,
+    "dur": 0.6
+   },
+   {
+    "t": 0.3,
+    "do": "event",
+    "name": "listenerEnter",
+    "essential": true
+   },
+   {
+    "t": 1,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "Something came up the stairs.",
+    "dur": 3
+   },
+   {
+    "t": 4.2,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "It can't see you. It hears you. Keep still, keep quiet, or hide in a locker.",
+    "dur": 5.5
+   }
+  ]
+ },
+ "ch1_own_voice": {
+  "id": "ch1_own_voice",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0.3,
+    "do": "event",
+    "name": "playTape",
+    "arg": "T03",
+    "essential": true
+   },
+   {
+    "t": 7.5,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "corridorWest",
+    "gain": 1.5
+   },
+   {
+    "t": 7.6,
+    "do": "shake",
+    "amount": 0.4,
+    "dur": 0.5
+   },
+   {
+    "t": 7.8,
+    "do": "look",
+    "target": "chiefDoorway",
+    "dur": 0.7
+   },
+   {
+    "t": 9.4,
+    "do": "voice",
+    "id": "mara_myvoice"
+   },
+   {
+    "t": 9.4,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "That's my voice. It's been listening to me.",
+    "dur": 3.4
+   },
+   {
+    "t": 13.2,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch1_power": {
+  "id": "ch1_power",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "corridorEast",
+    "gain": 0.9
+   },
+   {
+    "t": 0.4,
+    "do": "voice",
+    "id": "mara_power"
+   },
+   {
+    "t": 0.4,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "Lights. And the lock on the stairs.",
+    "dur": 3
+   },
+   {
+    "t": 3.8,
+    "do": "sound",
+    "id": "static",
+    "at": "radio",
+    "gain": 0.9
+   }
+  ]
+ },
+ "ch1_first_sighting": {
+  "id": "ch1_first_sighting",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "event",
+    "name": "listenerAppear",
+    "arg": "west",
+    "essential": true
+   },
+   {
+    "t": 0,
+    "do": "look",
+    "target": "listenerHead",
+    "dur": 1.3
+   },
+   {
+    "t": 0.7,
+    "do": "sound",
+    "id": "sting",
+    "gain": 0.8
+   },
+   {
+    "t": 1.1,
+    "do": "event",
+    "name": "tubesDie",
+    "essential": true
+   },
+   {
+    "t": 1.1,
+    "do": "timescale",
+    "to": 0.55,
+    "dur": 0.8
+   },
+   {
+    "t": 1.5,
+    "do": "event",
+    "name": "badge"
+   },
+   {
+    "t": 2.9,
+    "do": "shake",
+    "amount": 0.25,
+    "dur": 1.2
+   },
+   {
+    "t": 3.4,
+    "do": "timescale",
+    "to": 1,
+    "dur": 0.6
+   },
+   {
+    "t": 3.5,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "It heard the lights come on. Run for the stairwell.",
+    "dur": 4
+   },
+   {
+    "t": 3.6,
+    "do": "event",
+    "name": "listenerHunt",
+    "essential": true
+   },
+   {
+    "t": 3.6,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch1_it_passes": {
+  "id": "ch1_it_passes",
+  "steps": [
+   {
+    "t": 0,
+    "do": "event",
+    "name": "listenerHold",
+    "essential": true
+   },
+   {
+    "t": 1.6,
+    "do": "voice",
+    "id": "lure_somebody",
+    "at": "listenerHead"
+   },
+   {
+    "t": 1.6,
+    "do": "subtitle",
+    "speaker": "THE VOICE",
+    "text": "Somebody is.",
+    "dur": 2.4
+   },
+   {
+    "t": 2.4,
+    "do": "shake",
+    "amount": 0.15,
+    "dur": 1
+   },
+   {
+    "t": 3.6,
+    "do": "event",
+    "name": "badge"
+   },
+   {
+    "t": 5.2,
+    "do": "event",
+    "name": "listenerLeave",
+    "essential": true
+   }
+  ]
+ },
+ "ch2_intro": {
+  "id": "ch2_intro",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   },
+   {
+    "t": 0.3,
+    "do": "sound",
+    "id": "doorSlam",
+    "at": "entranceStairs",
+    "gain": 0.55
+   },
+   {
+    "t": 1.2,
+    "do": "fade",
+    "to": 0,
+    "dur": 3
+   },
+   {
+    "t": 3,
+    "do": "voice",
+    "id": "mara_ch2"
+   },
+   {
+    "t": 3,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "Toby's archive. He used to send me copies of the good ones.",
+    "dur": 3.8
+   },
+   {
+    "t": 7.4,
+    "do": "sound",
+    "id": "creak",
+    "at": "nextAisle",
+    "gain": 0.45
+   },
+   {
+    "t": 8.4,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(The shelves ring when you touch them. Walk softly.)",
+    "dur": 3.4
+   },
+   {
+    "t": 10.5,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch2_next_aisle": {
+  "id": "ch2_next_aisle",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0.2,
+    "do": "sound",
+    "id": "creak",
+    "at": "nextAisle",
+    "gain": 0.6
+   },
+   {
+    "t": 1.4,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(Something is walking the next aisle. Keep still. Breathe through your nose.)",
+    "dur": 4.2
+   }
+  ]
+ },
+ "ch3_intro": {
+  "id": "ch3_intro",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   },
+   {
+    "t": 0.2,
+    "do": "sound",
+    "id": "switch",
+    "gain": 0.8
+   },
+   {
+    "t": 0.6,
+    "do": "sound",
+    "id": "creak",
+    "at": "water",
+    "gain": 0.4
+   },
+   {
+    "t": 1.4,
+    "do": "fade",
+    "to": 0,
+    "dur": 3
+   },
+   {
+    "t": 3.6,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(The staff quarters. Where they slept. His room is down here somewhere.)",
+    "dur": 4.4
+   },
+   {
+    "t": 8.4,
+    "do": "sound",
+    "id": "drip",
+    "at": "water",
+    "gain": 0.7
+   },
+   {
+    "t": 9.2,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch3_brother_door": {
+  "id": "ch3_brother_door",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "shake",
+    "amount": 0.5,
+    "dur": 0.5
+   },
+   {
+    "t": 0.9,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(That was not him. It was never in there. It is coming up the corridor. Hide.)",
+    "dur": 3.8
+   }
+  ]
+ },
+ "ch3_tunnel_chase": {
+  "id": "ch3_tunnel_chase",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "sound",
+    "id": "sting",
+    "gain": 0.9
+   },
+   {
+    "t": 0,
+    "do": "shake",
+    "amount": 0.4,
+    "dur": 0.6
+   },
+   {
+    "t": 0.6,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(Run. Shut the doors behind you.)",
+    "dur": 2.8
+   }
+  ]
+ },
+ "ch4_intro": {
+  "id": "ch4_intro",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0,
+    "do": "fade",
+    "to": 1,
+    "dur": 0
+   },
+   {
+    "t": 0.3,
+    "do": "sound",
+    "id": "doorSlam",
+    "gain": 0.5
+   },
+   {
+    "t": 1.2,
+    "do": "fade",
+    "to": 0,
+    "dur": 3.5
+   },
+   {
+    "t": 2.6,
+    "do": "sound",
+    "id": "swell",
+    "at": "cageDoor",
+    "gain": 0.5
+   },
+   {
+    "t": 3.4,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(Under the mast. Where it started.)",
+    "dur": 3.2
+   },
+   {
+    "t": 7,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(Three consoles. Okonjo said to match them. The cage at the far end.)",
+    "dur": 4.2
+   },
+   {
+    "t": 11.4,
+    "do": "letterbox",
+    "on": false
+   },
+   {
+    "t": 11.6,
+    "do": "event",
+    "name": "playTape",
+    "arg": "T14"
+   }
+  ]
+ },
+ "ch4_all_tapes": {
+  "id": "ch4_all_tapes",
+  "skippable": false,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "sound",
+    "id": "static",
+    "gain": 1.2
+   },
+   {
+    "t": 0.2,
+    "do": "subtitle",
+    "speaker": "LASKO",
+    "text": "Night log... night log...",
+    "dur": 1.2
+   },
+   {
+    "t": 0.3,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 0.6,
+    "do": "sound",
+    "id": "static",
+    "at": "low",
+    "gain": 1
+   },
+   {
+    "t": 1.4,
+    "do": "subtitle",
+    "speaker": "CASTELLANOS",
+    "text": "What's for supper?",
+    "dur": 1.1
+   },
+   {
+    "t": 1.5,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 1.8,
+    "do": "sound",
+    "id": "static",
+    "at": "mid",
+    "gain": 1
+   },
+   {
+    "t": 2.5,
+    "do": "subtitle",
+    "speaker": "DVORAK",
+    "text": "It isn't me.",
+    "dur": 1
+   },
+   {
+    "t": 2.6,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 3.5,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "Hello? Is somebody on this floor?",
+    "dur": 1.2
+   },
+   {
+    "t": 3.6,
+    "do": "event",
+    "name": "ch4Near",
+    "essential": true
+   },
+   {
+    "t": 3.62,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 3.65,
+    "do": "sound",
+    "id": "sting",
+    "gain": 1
+   },
+   {
+    "t": 3.7,
+    "do": "shake",
+    "amount": 0.6,
+    "dur": 0.5
+   },
+   {
+    "t": 4.3,
+    "do": "event",
+    "name": "ch4Gone",
+    "essential": true
+   },
+   {
+    "t": 4.35,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 4.8,
+    "do": "subtitle",
+    "speaker": "TOBY?",
+    "text": "Mara?",
+    "dur": 1.2
+   },
+   {
+    "t": 5.4,
+    "do": "sound",
+    "id": "static",
+    "at": "high",
+    "gain": 1
+   },
+   {
+    "t": 6.2,
+    "do": "subtitle",
+    "speaker": "RENN",
+    "text": "Ask me again.",
+    "dur": 1.6
+   },
+   {
+    "t": 6.4,
+    "do": "event",
+    "name": "ch4Pulse",
+    "essential": true
+   },
+   {
+    "t": 7.4,
+    "do": "event",
+    "name": "ch4Cage",
+    "essential": true
+   },
+   {
+    "t": 7.9,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(The interlocks let go. The cage is open.)",
+    "dur": 3.2
+   },
+   {
+    "t": 11.2,
+    "do": "input",
+    "mode": "full"
+   }
+  ]
+ },
+ "ch4_master": {
+  "id": "ch4_master",
+  "skippable": true,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0.2,
+    "do": "look",
+    "target": "reel",
+    "dur": 1.4
+   },
+   {
+    "t": 0.6,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(The master reel is turning. By itself.)",
+    "dur": 3
+   },
+   {
+    "t": 2.4,
+    "do": "sound",
+    "id": "swell",
+    "at": "reel",
+    "gain": 0.7
+   },
+   {
+    "t": 3.6,
+    "do": "input",
+    "mode": "full"
+   }
+  ]
+ },
+ "ch4_end_a": {
+  "id": "ch4_end_a",
+  "skippable": false,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "lookOnly"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0.1,
+    "do": "sound",
+    "id": "static",
+    "at": "deck",
+    "gain": 0.8
+   },
+   {
+    "t": 0.8,
+    "do": "subtitle",
+    "speaker": "TOBY",
+    "text": "I love you. That is all it gets.",
+    "dur": 4
+   },
+   {
+    "t": 4.4,
+    "do": "sound",
+    "id": "swell",
+    "at": "reel",
+    "gain": 1
+   },
+   {
+    "t": 5.2,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Piotr Lasko.",
+    "dur": 1.3
+   },
+   {
+    "t": 6.550000000000001,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Ruth Ansel.",
+    "dur": 1.3
+   },
+   {
+    "t": 7.9,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Gideon Fairweather.",
+    "dur": 1.3
+   },
+   {
+    "t": 9.25,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Noreen Castellanos.",
+    "dur": 1.3
+   },
+   {
+    "t": 10.600000000000001,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Samir Dvorak.",
+    "dur": 1.3
+   },
+   {
+    "t": 11.95,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Ilse Marchetti.",
+    "dur": 1.3
+   },
+   {
+    "t": 13.3,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Halima Okonjo.",
+    "dur": 1.3
+   },
+   {
+    "t": 15.050000000000002,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Toby Voss.",
+    "dur": 1.8
+   },
+   {
+    "t": 17.250000000000004,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Aldous Renn.",
+    "dur": 2.2
+   },
+   {
+    "t": 18.6,
+    "do": "event",
+    "name": "endAWalk",
+    "essential": true
+   },
+   {
+    "t": 19,
+    "do": "look",
+    "target": "listenerHead",
+    "dur": 2.2
+   },
+   {
+    "t": 26,
+    "do": "fade",
+    "to": 1,
+    "dur": 3
+   },
+   {
+    "t": 29,
+    "do": "event",
+    "name": "endAGone",
+    "essential": true
+   },
+   {
+    "t": 29.6,
+    "do": "event",
+    "name": "caption",
+    "arg": "6|^Dawn. The pass road.|The radio on, between stations.",
+    "essential": true
+   },
+   {
+    "t": 36,
+    "do": "event",
+    "name": "caption",
+    "arg": "5|For a second, his voice:|\"That is all it gets.\"",
+    "essential": true
+   },
+   {
+    "t": 41.5,
+    "do": "event",
+    "name": "caption",
+    "arg": "6|Then, on another station, a stranger, saying it too.|She turned the radio off. She did not ask anything.",
+    "essential": true
+   },
+   {
+    "t": 48,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ },
+ "ch4_end_b": {
+  "id": "ch4_end_b",
+  "skippable": false,
+  "steps": [
+   {
+    "t": 0,
+    "do": "input",
+    "mode": "none"
+   },
+   {
+    "t": 0,
+    "do": "letterbox",
+    "on": true
+   },
+   {
+    "t": 0.4,
+    "do": "event",
+    "name": "reelStop",
+    "essential": true
+   },
+   {
+    "t": 0.7,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Mar—",
+    "dur": 0.6
+   },
+   {
+    "t": 1.4,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Ask—",
+    "dur": 0.5
+   },
+   {
+    "t": 2,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Elle—",
+    "dur": 0.5
+   },
+   {
+    "t": 2.6,
+    "do": "subtitle",
+    "speaker": "THE VOICES",
+    "text": "Night l—",
+    "dur": 0.5
+   },
+   {
+    "t": 3.3,
+    "do": "fade",
+    "to": 0.45,
+    "dur": 0.4
+   },
+   {
+    "t": 4.7,
+    "do": "fade",
+    "to": 0.7,
+    "dur": 0.4
+   },
+   {
+    "t": 5.2,
+    "do": "event",
+    "name": "endBStill",
+    "essential": true
+   },
+   {
+    "t": 6.1,
+    "do": "fade",
+    "to": 0.86,
+    "dur": 0.4
+   },
+   {
+    "t": 6.4,
+    "do": "subtitle",
+    "speaker": "",
+    "text": "(It stops in the dark. For the first time, it makes no sound at all.)",
+    "dur": 4
+   },
+   {
+    "t": 10.6,
+    "do": "event",
+    "name": "endBGone",
+    "essential": true
+   },
+   {
+    "t": 10.6,
+    "do": "fade",
+    "to": 1,
+    "dur": 2
+   },
+   {
+    "t": 13,
+    "do": "event",
+    "name": "caption",
+    "arg": "6|The torch fades. She winds it once.|Then she lets it go out.",
+    "essential": true
+   },
+   {
+    "t": 19.5,
+    "do": "voice",
+    "id": "mara_listen"
+   },
+   {
+    "t": 19.5,
+    "do": "subtitle",
+    "speaker": "MARA",
+    "text": "I'm here to listen.",
+    "dur": 3.6
+   },
+   {
+    "t": 24.5,
+    "do": "event",
+    "name": "caption",
+    "arg": "4|Nothing answers.",
+    "essential": true
+   },
+   {
+    "t": 29.5,
+    "do": "letterbox",
+    "on": false
+   }
+  ]
+ }
+}

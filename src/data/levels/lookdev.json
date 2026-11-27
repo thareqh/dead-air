@@ -1,0 +1,3124 @@
+{
+ "id": "lookdev",
+ "blender": true,
+ "name": "Switchboard Room (look development)",
+ "spawn": {
+  "x": -1.9,
+  "y": 0.05,
+  "z": 1.7,
+  "yawDeg": -62
+ },
+ "reverb": "office",
+ "surface": "lino",
+ "atlas": {
+  "texelsPerMeter": 24,
+  "padding": 1,
+  "inset": 0.012
+ },
+ "materials": {
+  "wallHi": {
+   "tex": "painted_plaster_wall",
+   "scale": 2.2,
+   "tint": "#c3cdbd"
+  },
+  "wallLo": {
+   "tex": "painted_plaster_wall",
+   "scale": 2.2,
+   "tint": "#5d7263"
+  },
+  "ceiling": {
+   "tex": "painted_plaster_wall",
+   "scale": 3,
+   "tint": "#cfcfc6"
+  },
+  "floor": {
+   "tex": "old_linoleum_flooring_01",
+   "scale": 2,
+   "tint": "#7d8f96"
+  },
+  "wood": {
+   "tex": "wood_table_worn",
+   "scale": 1.4,
+   "tint": "#cdbfb2"
+  },
+  "metal": {
+   "tex": "painted_plaster_wall",
+   "scale": 1.6,
+   "tint": "#6d7d76"
+  },
+  "rust": {
+   "tex": "rusty_metal_02",
+   "scale": 0.9,
+   "tint": "#b0a69e"
+  },
+  "trim": {
+   "color": "#3a463e",
+   "roughness": 0.55
+  },
+  "black": {
+   "color": "#0e0e10",
+   "roughness": 0.62
+  },
+  "brass": {
+   "color": "#8a6f3a",
+   "roughness": 0.4
+  },
+  "cardboard": {
+   "color": "#7a6248",
+   "roughness": 0.92
+  },
+  "cream": {
+   "color": "#a69d84",
+   "roughness": 0.7
+  },
+  "green": {
+   "color": "#22392b",
+   "roughness": 0.8
+  }
+ },
+ "lights": [
+  {
+   "type": "sun",
+   "n": "yard floodlight through the window",
+   "dir": [
+    -0.35,
+    -0.55,
+    0.75
+   ],
+   "color": "#9fbcff",
+   "irradiance": 2.6,
+   "spreadDeg": 1.2
+  },
+  {
+   "type": "sky",
+   "n": "night sky + snow glow",
+   "c": [
+    1.5,
+    1.6,
+    -2.72
+   ],
+   "u": [
+    0.8,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    0.6,
+    0
+   ],
+   "nrm": [
+    0,
+    0,
+    1
+   ],
+   "color": "#5d7fb8",
+   "radiance": 2.4
+  },
+  {
+   "type": "point",
+   "n": "red standby indicator",
+   "p": [
+    -3.1,
+    1.96,
+    0.55
+   ],
+   "color": "#ff3a20",
+   "intensity": 0.06,
+   "radius": 0.01
+  },
+  {
+   "type": "point",
+   "n": "corridor emergency lamp",
+   "p": [
+    -2.3,
+    2.4,
+    6.5
+   ],
+   "color": "#ff2a12",
+   "intensity": 0.5,
+   "radius": 0.04
+  }
+ ],
+ "bake": {
+  "emax": 16,
+  "directSamples": 4,
+  "skySamples": 16,
+  "gatherSamples": 40,
+  "bounces": 2,
+  "bounceBoost": 1.5,
+  "ambient": {
+   "color": "#7f96bd",
+   "irradiance": 0.14,
+   "aoDistance": 1.4
+  }
+ },
+ "probes": {
+  "min": [
+   -3.25,
+   0.25,
+   -2.25
+  ],
+  "spacing": 0.5,
+  "dims": [
+   14,
+   6,
+   10
+  ],
+  "samples": 48
+ },
+ "fx": {
+  "fog": {
+   "color": "#04060a",
+   "density": 0.065
+  },
+  "exposure": 1.2,
+  "probe": [
+   0,
+   1.6,
+   1.1
+  ],
+  "dynamicAmbient": [
+   0.035,
+   0.045,
+   0.07
+  ],
+  "skyCard": {
+   "c": [
+    1.5,
+    1.6,
+    -3.4
+   ],
+   "size": [
+    5,
+    4
+   ],
+   "top": "#16223c",
+   "bottom": "#4a5f86",
+   "intensity": 1
+  },
+  "shaft": {
+   "c": [
+    1.5,
+    1.6,
+    -2.55
+   ],
+   "u": [
+    0.78,
+    0,
+    0
+   ],
+   "v": [
+    0,
+    0.58,
+    0
+   ],
+   "dir": [
+    -0.35,
+    -0.55,
+    0.75
+   ],
+   "length": 4.6,
+   "color": "#9db8f0",
+   "intensity": 0
+  },
+  "dust": {
+   "count": 70,
+   "size": 0.008
+  }
+ },
+ "prims": [
+  {
+   "t": "box",
+   "n": "floor",
+   "p": [
+    0,
+    -0.1,
+    0
+   ],
+   "s": [
+    7.4,
+    0.2,
+    5.4
+   ],
+   "m": "floor",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "ceiling",
+   "p": [
+    0,
+    3.1,
+    0
+   ],
+   "s": [
+    7.4,
+    0.2,
+    5.4
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall S left of door lower",
+   "p": [
+    -3.23,
+    0.5,
+    2.6
+   ],
+   "s": [
+    0.94,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "px",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall S left of door upper",
+   "p": [
+    -3.23,
+    2,
+    2.6
+   ],
+   "s": [
+    0.94,
+    2,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "px",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall S right of door lower",
+   "p": [
+    0.93,
+    0.5,
+    2.6
+   ],
+   "s": [
+    5.54,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz",
+    "nx",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall S right of door upper",
+   "p": [
+    0.93,
+    2,
+    2.6
+   ],
+   "s": [
+    5.54,
+    2,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "nx",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall S above door",
+   "p": [
+    -2.3,
+    2.53,
+    2.6
+   ],
+   "s": [
+    0.92,
+    0.94,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz",
+    "ny",
+    "pz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor floor",
+   "p": [
+    -2.3,
+    -0.1,
+    4.7
+   ],
+   "s": [
+    2,
+    0.2,
+    4
+   ],
+   "m": "floor",
+   "faces": [
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor ceiling",
+   "p": [
+    -2.3,
+    3.1,
+    4.7
+   ],
+   "s": [
+    2,
+    0.2,
+    4
+   ],
+   "m": "ceiling",
+   "faces": [
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor W lower",
+   "p": [
+    -3.4,
+    0.5,
+    4.7
+   ],
+   "s": [
+    0.2,
+    1,
+    4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor W upper",
+   "p": [
+    -3.4,
+    2,
+    4.7
+   ],
+   "s": [
+    0.2,
+    2,
+    4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor E lower",
+   "p": [
+    -1.2,
+    0.5,
+    4.7
+   ],
+   "s": [
+    0.2,
+    1,
+    4
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor E upper",
+   "p": [
+    -1.2,
+    2,
+    4.7
+   ],
+   "s": [
+    0.2,
+    2,
+    4
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor end lower",
+   "p": [
+    -2.3,
+    0.5,
+    6.8
+   ],
+   "s": [
+    2.4,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "corridor end upper",
+   "p": [
+    -2.3,
+    2,
+    6.8
+   ],
+   "s": [
+    2.4,
+    2,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nz"
+   ],
+   "collide": true
+  },
+  {
+   "t": "cyl",
+   "n": "corridor pipe",
+   "p": [
+    -3.2,
+    2.8,
+    4.7
+   ],
+   "r": 0.04,
+   "h": 4,
+   "m": "rust",
+   "axis": "z"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp body",
+   "p": [
+    -2.3,
+    2.42,
+    6.66
+   ],
+   "s": [
+    0.22,
+    0.1,
+    0.07
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "emergency lamp lens",
+   "p": [
+    -2.3,
+    2.42,
+    6.62
+   ],
+   "s": [
+    0.16,
+    0.05,
+    0.012
+   ],
+   "m": "none",
+   "emissive": "#ff2a12",
+   "emissiveIntensity": 3
+  },
+  {
+   "t": "box",
+   "n": "wall E lower",
+   "p": [
+    3.6,
+    0.5,
+    0
+   ],
+   "s": [
+    0.2,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall E upper",
+   "p": [
+    3.6,
+    2,
+    0
+   ],
+   "s": [
+    0.2,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall W lower",
+   "p": [
+    -3.6,
+    0.5,
+    0
+   ],
+   "s": [
+    0.2,
+    1,
+    5
+   ],
+   "m": "wallLo",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall W upper",
+   "p": [
+    -3.6,
+    2,
+    0
+   ],
+   "s": [
+    0.2,
+    2,
+    5
+   ],
+   "m": "wallHi",
+   "faces": [
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N left lower",
+   "p": [
+    -1.5,
+    0.5,
+    -2.6
+   ],
+   "s": [
+    4.4,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N left upper",
+   "p": [
+    -1.5,
+    2,
+    -2.6
+   ],
+   "s": [
+    4.4,
+    2,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "px"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N right lower",
+   "p": [
+    3,
+    0.5,
+    -2.6
+   ],
+   "s": [
+    1.4,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N right upper",
+   "p": [
+    3,
+    2,
+    -2.6
+   ],
+   "s": [
+    1.4,
+    2,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "nx"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N below window",
+   "p": [
+    1.5,
+    0.5,
+    -2.6
+   ],
+   "s": [
+    1.6,
+    1,
+    0.2
+   ],
+   "m": "wallLo",
+   "faces": [
+    "pz",
+    "py"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "wall N above window",
+   "p": [
+    1.5,
+    2.6,
+    -2.6
+   ],
+   "s": [
+    1.6,
+    0.8,
+    0.2
+   ],
+   "m": "wallHi",
+   "faces": [
+    "pz",
+    "ny"
+   ],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "window blocker (collision only)",
+   "p": [
+    1.5,
+    1.6,
+    -2.65
+   ],
+   "s": [
+    1.6,
+    1.2,
+    0.1
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "skirting S left",
+   "p": [
+    -3.173,
+    0.06,
+    2.49
+   ],
+   "s": [
+    0.655,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting S right",
+   "p": [
+    0.873,
+    0.06,
+    2.49
+   ],
+   "s": [
+    5.255,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting N left",
+   "p": [
+    -1.4,
+    0.06,
+    -2.49
+   ],
+   "s": [
+    4.2,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting N right",
+   "p": [
+    2.9,
+    0.06,
+    -2.49
+   ],
+   "s": [
+    1.2,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting E",
+   "p": [
+    3.49,
+    0.06,
+    0
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting W",
+   "p": [
+    -3.49,
+    0.06,
+    0
+   ],
+   "s": [
+    0.02,
+    0.12,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail S left",
+   "p": [
+    -3.173,
+    1.02,
+    2.488
+   ],
+   "s": [
+    0.655,
+    0.045,
+    0.025
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail S right",
+   "p": [
+    0.873,
+    1.02,
+    2.488
+   ],
+   "s": [
+    5.255,
+    0.045,
+    0.025
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail N left",
+   "p": [
+    -1.4,
+    1.02,
+    -2.487
+   ],
+   "s": [
+    4.2,
+    0.045,
+    0.025
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail N right",
+   "p": [
+    2.9,
+    1.02,
+    -2.487
+   ],
+   "s": [
+    1.2,
+    0.045,
+    0.025
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail E",
+   "p": [
+    3.488,
+    1.02,
+    0
+   ],
+   "s": [
+    0.025,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "dado rail W",
+   "p": [
+    -3.487,
+    1.02,
+    0
+   ],
+   "s": [
+    0.025,
+    0.045,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "picture rail S",
+   "p": [
+    0,
+    2.55,
+    2.49
+   ],
+   "s": [
+    7,
+    0.035,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "picture rail N left",
+   "p": [
+    -1.4,
+    2.55,
+    -2.49
+   ],
+   "s": [
+    4.2,
+    0.035,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "picture rail N right",
+   "p": [
+    2.9,
+    2.55,
+    -2.49
+   ],
+   "s": [
+    1.2,
+    0.035,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "picture rail E",
+   "p": [
+    3.49,
+    2.55,
+    0
+   ],
+   "s": [
+    0.02,
+    0.035,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "nx",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "picture rail W",
+   "p": [
+    -3.49,
+    2.55,
+    0
+   ],
+   "s": [
+    0.02,
+    0.035,
+    5
+   ],
+   "m": "trim",
+   "faces": [
+    "px",
+    "py",
+    "ny"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "skirting N under window",
+   "p": [
+    1.5,
+    0.06,
+    -2.49
+   ],
+   "s": [
+    1.6,
+    0.12,
+    0.02
+   ],
+   "m": "trim",
+   "faces": [
+    "pz",
+    "py"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "window sill",
+   "p": [
+    1.5,
+    1,
+    -2.45
+   ],
+   "s": [
+    1.76,
+    0.04,
+    0.16
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "mullion v",
+   "p": [
+    1.5,
+    1.6,
+    -2.6
+   ],
+   "s": [
+    0.045,
+    1.2,
+    0.05
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "mullion h",
+   "p": [
+    1.5,
+    1.62,
+    -2.6
+   ],
+   "s": [
+    1.6,
+    0.045,
+    0.05
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "frame l",
+   "p": [
+    0.725,
+    1.6,
+    -2.6
+   ],
+   "s": [
+    0.05,
+    1.2,
+    0.09
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "frame r",
+   "p": [
+    2.275,
+    1.6,
+    -2.6
+   ],
+   "s": [
+    0.05,
+    1.2,
+    0.09
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "frame t",
+   "p": [
+    1.5,
+    2.175,
+    -2.6
+   ],
+   "s": [
+    1.6,
+    0.05,
+    0.09
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "frame b",
+   "p": [
+    1.5,
+    1.04,
+    -2.6
+   ],
+   "s": [
+    1.6,
+    0.05,
+    0.09
+   ],
+   "m": "trim",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "door frame l",
+   "p": [
+    -2.8,
+    1.06,
+    2.46
+   ],
+   "s": [
+    0.09,
+    2.12,
+    0.08
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "px",
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "door frame r",
+   "p": [
+    -1.8,
+    1.06,
+    2.46
+   ],
+   "s": [
+    0.09,
+    2.12,
+    0.08
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "px",
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "door frame t",
+   "p": [
+    -2.3,
+    2.16,
+    2.46
+   ],
+   "s": [
+    1.09,
+    0.09,
+    0.08
+   ],
+   "m": "trim",
+   "faces": [
+    "nz",
+    "ny",
+    "py"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "ceiling pipe",
+   "p": [
+    0,
+    2.86,
+    1.75
+   ],
+   "r": 0.05,
+   "h": 7,
+   "m": "rust",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "ceiling pipe thin",
+   "p": [
+    0,
+    2.84,
+    1.58
+   ],
+   "r": 0.028,
+   "h": 7,
+   "m": "rust",
+   "axis": "x"
+  },
+  {
+   "t": "box",
+   "n": "pipe bracket",
+   "p": [
+    -2.6,
+    2.93,
+    1.68
+   ],
+   "s": [
+    0.03,
+    0.14,
+    0.26
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "pipe bracket",
+   "p": [
+    -0.4,
+    2.93,
+    1.68
+   ],
+   "s": [
+    0.03,
+    0.14,
+    0.26
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "pipe bracket",
+   "p": [
+    1.8,
+    2.93,
+    1.68
+   ],
+   "s": [
+    0.03,
+    0.14,
+    0.26
+   ],
+   "m": "black"
+  },
+  {
+   "t": "cyl",
+   "n": "corner riser",
+   "p": [
+    3.4,
+    1.5,
+    -2.4
+   ],
+   "r": 0.045,
+   "h": 3,
+   "m": "rust"
+  },
+  {
+   "t": "cyl",
+   "n": "conduit to power box",
+   "p": [
+    -0.6,
+    2.35,
+    2.485
+   ],
+   "r": 0.012,
+   "h": 1.3,
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    0.85,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    0.98,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.11,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.24,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.37,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.5,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.63,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.76,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    1.89,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    2.02,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "box",
+   "n": "radiator fin",
+   "p": [
+    2.15,
+    0.46,
+    -2.38
+   ],
+   "s": [
+    0.05,
+    0.6,
+    0.11
+   ],
+   "m": "metal"
+  },
+  {
+   "t": "cyl",
+   "n": "radiator pipe",
+   "p": [
+    1.5,
+    0.11,
+    -2.4
+   ],
+   "r": 0.02,
+   "h": 1.9,
+   "m": "rust",
+   "axis": "x"
+  },
+  {
+   "t": "box",
+   "n": "radiator (collision only)",
+   "p": [
+    1.5,
+    0.4,
+    -2.38
+   ],
+   "s": [
+    1.5,
+    0.8,
+    0.14
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "switchboard base",
+   "p": [
+    -3.15,
+    0.45,
+    0.55
+   ],
+   "s": [
+    0.7,
+    0.9,
+    2.2
+   ],
+   "m": "metal",
+   "collide": true,
+   "faces": [
+    "px",
+    "py",
+    "pz",
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "switchboard key shelf",
+   "p": [
+    -2.92,
+    0.93,
+    0.55
+   ],
+   "s": [
+    0.34,
+    0.05,
+    2.2
+   ],
+   "m": "wood",
+   "lm": 1.5
+  },
+  {
+   "t": "box",
+   "n": "switchboard panel",
+   "p": [
+    -3.35,
+    1.5,
+    0.55
+   ],
+   "s": [
+    0.3,
+    1.14,
+    2.2
+   ],
+   "m": "metal",
+   "collide": true,
+   "faces": [
+    "px",
+    "py",
+    "pz",
+    "nz"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "jack field 0",
+   "p": [
+    -3.192,
+    1.18,
+    0.55
+   ],
+   "s": [
+    0.016,
+    0.15,
+    2
+   ],
+   "m": "black",
+   "faces": [
+    "px"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "jack field 1",
+   "p": [
+    -3.192,
+    1.45,
+    0.55
+   ],
+   "s": [
+    0.016,
+    0.15,
+    2
+   ],
+   "m": "black",
+   "faces": [
+    "px"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "jack field 2",
+   "p": [
+    -3.192,
+    1.72,
+    0.55
+   ],
+   "s": [
+    0.016,
+    0.15,
+    2
+   ],
+   "m": "black",
+   "faces": [
+    "px"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    -0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    -0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    0.55
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    0.77
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    0.99
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    1.21
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.18,
+    1.43
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    -0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    -0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    0.55
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    0.77
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    0.99
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    1.21
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.45,
+    1.43
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    -0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    -0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    0.11
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    0.33
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    0.55
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    0.77
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    0.99
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    1.21
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "cyl",
+   "n": "jack",
+   "p": [
+    -3.18,
+    1.72,
+    1.43
+   ],
+   "r": 0.012,
+   "h": 0.012,
+   "m": "brass",
+   "axis": "x"
+  },
+  {
+   "t": "box",
+   "n": "standby indicator",
+   "p": [
+    -3.185,
+    1.96,
+    0.55
+   ],
+   "s": [
+    0.02,
+    0.035,
+    0.035
+   ],
+   "m": "none",
+   "emissive": "#ff4326",
+   "emissiveIntensity": 4
+  },
+  {
+   "t": "box",
+   "n": "metal_stool_01 (proxy)",
+   "p": [
+    -2.3,
+    0.44,
+    0.7
+   ],
+   "s": [
+    0.36,
+    0.88,
+    0.36
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 20
+  },
+  {
+   "t": "box",
+   "n": "metal_office_desk (proxy)",
+   "p": [
+    0.3,
+    0.395,
+    -0.2
+   ],
+   "s": [
+    2,
+    0.79,
+    0.95
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 4
+  },
+  {
+   "t": "box",
+   "n": "SchoolChair_01 (proxy)",
+   "p": [
+    0.5,
+    0.5,
+    0.72
+   ],
+   "s": [
+    0.56,
+    1,
+    0.68
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 196
+  },
+  {
+   "t": "box",
+   "n": "painted_wooden_cabinet (proxy)",
+   "p": [
+    3.17,
+    0.59,
+    -1.25
+   ],
+   "s": [
+    1.19,
+    1.18,
+    0.61
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": -90
+  },
+  {
+   "t": "box",
+   "n": "worn_metal_rack (proxy)",
+   "p": [
+    -1.55,
+    0.95,
+    -2.18
+   ],
+   "s": [
+    0.92,
+    1.9,
+    0.6
+   ],
+   "m": "none",
+   "faces": [],
+   "collide": true,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "old_military_crate (proxy)",
+   "p": [
+    -2.95,
+    0.15,
+    -1.5
+   ],
+   "s": [
+    1.81,
+    0.3,
+    0.98
+   ],
+   "m": "proxy",
+   "faces": [],
+   "collide": true,
+   "yaw": 90
+  },
+  {
+   "t": "box",
+   "n": "locker",
+   "p": [
+    3.2,
+    0.95,
+    1.85
+   ],
+   "s": [
+    0.58,
+    1.9,
+    0.9
+   ],
+   "m": "metal",
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "locker door gap",
+   "p": [
+    2.906,
+    0.95,
+    1.85
+   ],
+   "s": [
+    0.008,
+    1.84,
+    0.012
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.6,
+    1.62
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.6,
+    2.08
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.635,
+    1.62
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.635,
+    2.08
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.67,
+    1.62
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.67,
+    2.08
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.705,
+    1.62
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.705,
+    2.08
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.74,
+    1.62
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "box",
+   "n": "locker vent",
+   "p": [
+    2.906,
+    1.74,
+    2.08
+   ],
+   "s": [
+    0.008,
+    0.012,
+    0.22
+   ],
+   "m": "black",
+   "faces": [
+    "nx"
+   ]
+  },
+  {
+   "t": "cyl",
+   "n": "locker handle",
+   "p": [
+    2.9,
+    1,
+    1.9
+   ],
+   "r": 0.012,
+   "h": 0.05,
+   "m": "brass",
+   "axis": "x",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "shelf board",
+   "p": [
+    1.3,
+    1.5,
+    2.36
+   ],
+   "s": [
+    1.7,
+    0.03,
+    0.28
+   ],
+   "m": "wood",
+   "lm": 1.5
+  },
+  {
+   "t": "box",
+   "n": "shelf bracket l",
+   "p": [
+    0.6,
+    1.4,
+    2.4
+   ],
+   "s": [
+    0.03,
+    0.18,
+    0.2
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "shelf bracket r",
+   "p": [
+    2,
+    1.4,
+    2.4
+   ],
+   "s": [
+    0.03,
+    0.18,
+    0.2
+   ],
+   "m": "black"
+  },
+  {
+   "t": "box",
+   "n": "tape box 0",
+   "p": [
+    0.62,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 1",
+   "p": [
+    0.693,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 2",
+   "p": [
+    0.766,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "green",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 3",
+   "p": [
+    0.839,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 4",
+   "p": [
+    0.912,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cream",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 5",
+   "p": [
+    0.985,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 6",
+   "p": [
+    1.058,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 7",
+   "p": [
+    1.131,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "green",
+   "lm": 1.5,
+   "yaw": 0
+  },
+  {
+   "t": "box",
+   "n": "tape box 8",
+   "p": [
+    1.204,
+    1.652,
+    2.36
+   ],
+   "s": [
+    0.062,
+    0.27,
+    0.26
+   ],
+   "m": "cardboard",
+   "lm": 1.5,
+   "yaw": 9
+  },
+  {
+   "t": "box",
+   "n": "tape box flat",
+   "p": [
+    1.62,
+    1.546,
+    2.35
+   ],
+   "s": [
+    0.27,
+    0.062,
+    0.26
+   ],
+   "m": "cardboard",
+   "yaw": 14,
+   "lm": 1.5
+  },
+  {
+   "t": "cyl",
+   "n": "loose reel",
+   "p": [
+    1.95,
+    1.532,
+    2.36
+   ],
+   "r": 0.125,
+   "h": 0.035,
+   "m": "black",
+   "lm": 2
+  },
+  {
+   "t": "box",
+   "n": "carton",
+   "p": [
+    2.3,
+    0.17,
+    -1.95
+   ],
+   "s": [
+    0.45,
+    0.34,
+    0.36
+   ],
+   "m": "cardboard",
+   "yaw": 24,
+   "collide": true
+  },
+  {
+   "t": "box",
+   "n": "carton small",
+   "p": [
+    2.33,
+    0.45,
+    -1.97
+   ],
+   "s": [
+    0.3,
+    0.22,
+    0.26
+   ],
+   "m": "cardboard",
+   "yaw": -11
+  }
+ ],
+ "models": [
+  {
+   "id": "metal_stool_01",
+   "p": [
+    -2.3,
+    0,
+    0.7
+   ],
+   "yaw": 20,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "metal_office_desk",
+   "p": [
+    0.3,
+    0,
+    -0.205
+   ],
+   "yaw": 4,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "desk_lamp_arm_01",
+   "p": [
+    -0.446,
+    0.875,
+    -0.332
+   ],
+   "yaw": 205,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "vintage_radio_transceiver",
+   "p": [
+    0.55,
+    0.785,
+    -0.396
+   ],
+   "yaw": -8,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "portable_cassette_player",
+   "p": [
+    -0.006,
+    0.805,
+    0.017
+   ],
+   "yaw": 28,
+   "rx": -90,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "clipboard",
+   "p": [
+    1.026,
+    0.785,
+    -0.081
+   ],
+   "yaw": -17,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "SchoolChair_01",
+   "p": [
+    0.5,
+    0,
+    0.72
+   ],
+   "yaw": 196,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "painted_wooden_cabinet",
+   "p": [
+    3.195,
+    0,
+    -1.255
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "office_notepads",
+   "p": [
+    3.17,
+    1.176,
+    -1.246
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 0.85,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "worn_metal_rack",
+   "p": [
+    -1.55,
+    0,
+    -2.18
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "old_military_crate",
+   "p": [
+    -2.77,
+    0,
+    -1.505
+   ],
+   "yaw": 90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": true
+  },
+  {
+   "id": "korean_fire_extinguisher_01",
+   "p": [
+    -1.46,
+    0,
+    2.359
+   ],
+   "yaw": 170,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0,
+   "shadow": false
+  },
+  {
+   "id": "wall_clock",
+   "p": [
+    3.495,
+    2.25,
+    0.6
+   ],
+   "yaw": -90,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0
+  },
+  {
+   "id": "fire_alarm",
+   "p": [
+    -1.55,
+    1.5,
+    2.497
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0
+  },
+  {
+   "id": "power_box_01",
+   "p": [
+    -0.6,
+    1.45,
+    2.445
+   ],
+   "yaw": 180,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0
+  },
+  {
+   "id": "mounted_fluorescent_lights",
+   "p": [
+    0.1,
+    2.998,
+    0.5
+   ],
+   "yaw": 0,
+   "rx": 0,
+   "scale": 1,
+   "emissive": 0
+  }
+ ],
+ "entities": {
+  "doors": [
+   {
+    "id": "door_south",
+    "hinge": [
+     -2.755,
+     0,
+     2.6
+    ],
+    "width": 0.91,
+    "height": 2.06,
+    "thickness": 0.04,
+    "openYawDeg": -95,
+    "m": "wood"
+   }
+  ],
+  "hidingSpots": [
+   {
+    "id": "locker_se",
+    "kind": "locker",
+    "at": [
+     2.86,
+     1.25,
+     1.85
+    ],
+    "eye": [
+     3.14,
+     1.52,
+     1.85
+    ],
+    "yawDeg": 90,
+    "exit": [
+     2.45,
+     0.05,
+     1.85
+    ]
+   }
+  ],
+  "pickups": [
+   {
+    "id": "fuse_15a",
+    "item": "fuse15",
+    "p": [
+     -2.9,
+     0.985,
+     1.05
+    ],
+    "shape": "fuse"
+   },
+   {
+    "id": "tape_T04",
+    "item": "tape:T04",
+    "p": [
+     0.779,
+     0.802,
+     -0.514
+    ],
+    "shape": "tape"
+   }
+  ],
+  "checkpoints": [
+   {
+    "id": "cp_room",
+    "min": [
+     -3.5,
+     0,
+     -2.5
+    ],
+    "max": [
+     3.5,
+     3,
+     2.4
+    ],
+    "spawn": {
+     "x": -1.9,
+     "y": 0.05,
+     "z": 1.7,
+     "yawDeg": -62
+    }
+   },
+   {
+    "id": "cp_corridor",
+    "min": [
+     -3.3,
+     0,
+     3.4
+    ],
+    "max": [
+     -1.2999999999999998,
+     3,
+     6.7
+    ],
+    "spawn": {
+     "x": -2.3,
+     "y": 0.05,
+     "z": 3.6,
+     "yawDeg": 180
+    }
+   }
+  ],
+  "debugThreat": [
+   -2.3,
+   1.5,
+   6.2
+  ],
+  "listener": {
+   "spawn": [
+    -2.3,
+    6.2
+   ],
+   "patrol": [
+    [
+     -2.3,
+     5.6
+    ],
+    [
+     -2.3,
+     3.5
+    ],
+    [
+     -1.6,
+     1.3
+    ],
+    [
+     1.7,
+     1.4
+    ],
+    [
+     1.9,
+     -1
+    ],
+    [
+     -1.7,
+     -0.9
+    ],
+    [
+     -2.3,
+     1.9
+    ]
+   ],
+   "nav": {
+    "minX": -4,
+    "maxX": 4,
+    "minZ": -3,
+    "maxZ": 7.2
+   }
+  },
+  "apparitions": [
+   {
+    "p": [
+     -2.3,
+     0,
+     6.35
+    ],
+    "yawDeg": 180
+   },
+   {
+    "p": [
+     1.5,
+     0.35,
+     -3.15
+    ],
+    "yawDeg": 0
+   },
+   {
+    "p": [
+     -3.05,
+     0,
+     -2.1
+    ],
+    "yawDeg": 45
+   }
+  ],
+  "soundSpots": {
+   "far": [
+    [
+     -2.3,
+     1.4,
+     9
+    ],
+    [
+     8,
+     1.4,
+     4
+    ],
+    [
+     -8,
+     1.4,
+     -3
+    ],
+    [
+     3,
+     1.4,
+     -9
+    ]
+   ],
+   "above": [
+    [
+     -2.5,
+     4.2,
+     -1.5
+    ],
+    [
+     2.5,
+     4.2,
+     1.2
+    ]
+   ],
+   "knock": [
+    [
+     -2.3,
+     1.3,
+     6.9
+    ],
+    [
+     3.45,
+     1.2,
+     1.85
+    ],
+    [
+     3.6,
+     1.5,
+     -0.6
+    ]
+   ],
+   "radio": [
+    0.5,
+    0.95,
+    -0.3
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "appId": "com.deadair.game",
+  "appName": "DEAD AIR",
+  "webDir": "dist",
+  "backgroundColor": "#000000",
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": false
+  }
+}

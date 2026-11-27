@@ -1,0 +1,423 @@
+{
+  "sim": {
+    "hz": 60,
+    "maxSubSteps": 5,
+    "gravity": 9.81
+  },
+  "player": {
+    "speed": {
+      "crouch": 1.2,
+      "walk": 2.4,
+      "sprint": 4.8,
+      "recorderMultiplier": 0.5
+    },
+    "accel": 22,
+    "eyeHeight": {
+      "stand": 1.65,
+      "crouch": 1
+    },
+    "bodyHeight": {
+      "stand": 1.8,
+      "crouch": 1.1
+    },
+    "capsuleRadius": 0.3,
+    "controllerOffset": 0.02,
+    "autostep": {
+      "maxHeight": 0.3,
+      "minWidth": 0.2
+    },
+    "snapToGround": 0.3,
+    "maxSlopeDeg": 45,
+    "stamina": {
+      "sprintSeconds": 6,
+      "recoverSeconds": 4,
+      "resumeAt": 0.25
+    },
+    "interact": {
+      "range": 2
+    },
+    "peek": {
+      "offset": 0.35,
+      "rollDeg": 8,
+      "speed": 8
+    },
+    "holdBreath": {
+      "max": 8,
+      "cooldown": 6
+    },
+    "inventory": {
+      "slots": 6
+    },
+    "pitchLimitDeg": 85
+  },
+  "camera": {
+    "near": 0.05,
+    "far": 120,
+    "fov": {
+      "base": 70,
+      "sprint": 76,
+      "chase": 80,
+      "speed": 6
+    },
+    "bob": {
+      "walk": 0.025,
+      "sprint": 0.05,
+      "crouch": 0.012,
+      "stepLength": 1.5
+    },
+    "landDip": 0.08,
+    "eyeLerp": 10,
+    "idle": {
+      "bobY": 0.004,
+      "rollDeg": 0.18,
+      "hz": 0.27
+    }
+  },
+  "input": {
+    "mouseRadPerPx": 0.0022,
+    "touchRadPerPx": 0.0055,
+    "gamepadRadPerSec": 2.6,
+    "gamepadDeadzone": 0.15,
+    "touch": {
+      "joystickRadius": 60,
+      "sprintEdge": 0.95,
+      "minButtonPx": 56
+    }
+  },
+  "quality": {
+    "presets": {
+      "low": {
+        "renderScale": 0.75,
+        "maxPixelRatio": 1.5,
+        "shadows": "none",
+        "shadowMapSize": 0,
+        "bloom": false,
+        "ssao": false,
+        "textureMax": 512
+      },
+      "medium": {
+        "renderScale": 0.85,
+        "maxPixelRatio": 2,
+        "shadows": "hard",
+        "shadowMapSize": 1024,
+        "bloom": true,
+        "ssao": false,
+        "textureMax": 1024
+      },
+      "high": {
+        "renderScale": 1,
+        "maxPixelRatio": 2.5,
+        "shadows": "soft",
+        "shadowMapSize": 1024,
+        "bloom": true,
+        "ssao": true,
+        "textureMax": 2048
+      }
+    },
+    "benchmark": {
+      "seconds": 5,
+      "warmupSeconds": 0.5,
+      "highBelowMs": 17.5,
+      "mediumBelowMs": 25,
+      "ignoreAboveMs": 250
+    },
+    "dynamicResolution": {
+      "minScale": 0.6,
+      "step": 0.05,
+      "windowFrames": 30,
+      "dropAboveMs": 18.5,
+      "raiseBelowMs": 17.2,
+      "raiseAfterSeconds": 3,
+      "holdAfterDropSeconds": 5
+    }
+  },
+  "budgets": {
+    "drawCalls": 150,
+    "triangles": 300000,
+    "textureMemoryMB": 250,
+    "downloadMB": 150,
+    "chapterLoadSeconds": 6,
+    "worstFrameMs": 50
+  },
+  "flashlight": {
+    "color": "#ffe9c4",
+    "intensity": 80,
+    "range": 18,
+    "angleDeg": 28,
+    "penumbra": 0.35,
+    "followRate": 14,
+    "switchRate": 18,
+    "hand": {
+      "x": 0.13,
+      "y": -0.125,
+      "z": -0.3
+    },
+    "cone": {
+      "length": 5,
+      "strength": 0.07
+    },
+    "chargeSeconds": 90,
+    "dimLastSeconds": 20,
+    "windSeconds": 3,
+    "dust": {
+      "count": 140,
+      "length": 3.2,
+      "size": 0.006
+    },
+    "minBrightness": 0.1,
+    "windBrightness": 0.55,
+    "handModel": {
+      "along": 0.055,
+      "rollDeg": 0,
+      "scale": 0.95
+    }
+  },
+  "post": {
+    "bloom": {
+      "intensity": 0.75,
+      "threshold": 0.82,
+      "smoothing": 0.3
+    },
+    "grain": 0.14,
+    "vignette": {
+      "offset": 0.3,
+      "darkness": 0.66
+    },
+    "probeIntensity": 0.45,
+    "sharpen": 0.55,
+    "fringe": 0.012,
+    "fringeStress": 0.06,
+    "dof": {
+      "focusRange": 5.5,
+      "bokehMedium": 1.3,
+      "bokehHigh": 1.8,
+      "minFocus": 0.7,
+      "maxFocus": 9,
+      "focusRate": 3.5
+    },
+    "adaptation": {
+      "lightOn": 0.85,
+      "lightOff": 1.12,
+      "rate": 0.9,
+      "nearTo": 3.4,
+      "nearFloor": 0.15
+    }
+  },
+  "audio": {
+    "master": 0.9,
+    "music": 0.7,
+    "sfx": 1,
+    "voice": 1,
+    "reverb": {
+      "office": {
+        "seconds": 0.55,
+        "wet": 0.22,
+        "damp": 3800
+      },
+      "corridor": {
+        "seconds": 1.3,
+        "wet": 0.3,
+        "damp": 3000
+      },
+      "hall": {
+        "seconds": 2.8,
+        "wet": 0.38,
+        "damp": 2600
+      },
+      "tunnel": {
+        "seconds": 3.6,
+        "wet": 0.45,
+        "damp": 1800
+      }
+    },
+    "step": {
+      "walk": 0.78,
+      "sprint": 1.15,
+      "crouch": 0.6
+    },
+    "stepGain": {
+      "walk": 0.5,
+      "sprint": 0.9,
+      "crouch": 0.16
+    }
+  },
+  "noise": {
+    "radius": {
+      "crouchStep": 1.5,
+      "walkStep": 5,
+      "sprintStep": 12,
+      "doorSlow": 2,
+      "doorNormal": 7,
+      "doorSlam": 18,
+      "wind": 8,
+      "throwImpact": 15,
+      "radio": 14,
+      "exhausted": 4,
+      "tape": 6,
+      "pickup": 1.5,
+      "hideEnter": 3
+    },
+    "waterMultiplier": 2,
+    "memorySeconds": 5,
+    "indicatorSeconds": 0.7
+  },
+  "door": {
+    "openSeconds": 0.9,
+    "slowSeconds": 2.6,
+    "slamSeconds": 0.2,
+    "slamDistance": 1,
+    "slamMinSpeed": 4
+  },
+  "interact": {
+    "holdThreshold": 0.3,
+    "radius": 0.28
+  },
+  "fear": {
+    "startDistance": 14,
+    "fullDistance": 3,
+    "risePerSecond": 0.5,
+    "fallPerSecond": 0.12,
+    "noSightFactor": 0.6,
+    "bpmCalm": 60,
+    "bpmPanic": 150,
+    "vignetteExtra": 0.25,
+    "lowpassHz": 1800
+  },
+  "recorder": {
+    "raiseRate": 7,
+    "range": 30,
+    "speedMultiplier": 0.5
+  },
+  "hiding": {
+    "yawLimitDeg": 28,
+    "pitchLimitDeg": 12,
+    "enterSeconds": 0.7
+  },
+  "dread": {
+    "firstDelay": 14,
+    "minGap": 14,
+    "maxGap": 34,
+    "figureCooldown": 95,
+    "figureSeenSeconds": 0.3,
+    "figureMinDistance": 3.5,
+    "followSeconds": 8,
+    "followDelay": 0.42,
+    "followDistance": 2.4,
+    "darkRise": 0.035,
+    "lightFall": 0.05,
+    "baseLevel": 0.25
+  },
+  "listener": {
+    "height": 2.3,
+    "speed": {
+      "patrol": 1.3,
+      "investigate": 2.2,
+      "search": 1.6,
+      "chase": 5.2
+    },
+    "turnRateDeg": 200,
+    "turnPenalty": 0.55,
+    "turnPenaltyAboveDeg": 60,
+    "awareness": {
+      "gainPerLoudness": 0.45,
+      "decayPerSecond": 0.06,
+      "suspicious": 0.3,
+      "investigate": 0.6,
+      "chase": 1
+    },
+    "touchRadius": 0.8,
+    "attackRange": 0.9,
+    "attackSeconds": 1.4,
+    "suspiciousSeconds": 2.5,
+    "listenPause": [
+      3,
+      6
+    ],
+    "investigateLinger": [
+      6,
+      10
+    ],
+    "searchRadius": 8,
+    "searchRecentNoiseSeconds": 5,
+    "searchRandomCheck": 0.15,
+    "searchSpotSeconds": 2.2,
+    "chaseLoseSeconds": 8,
+    "staggerSeconds": 2.5,
+    "staggerDoorDistance": 1.7,
+    "doorOpenDelay": 1.5,
+    "doorReach": 1.1,
+    "lureMinInterval": 90,
+    "lureSeconds": 4,
+    "arriveDistance": 0.35,
+    "ambush": {
+      "chance": 0.4,
+      "seconds": [
+        18,
+        32
+      ],
+      "hearing": 1.5
+    },
+    "lurch": {
+      "seconds": 0.35,
+      "boost": 2.1,
+      "every": [
+        2.5,
+        6.5
+      ]
+    },
+    "doubleBack": {
+      "chance": 0.3,
+      "delay": [
+        7,
+        13
+      ],
+      "quietSeconds": 45
+    },
+    "nearFlickerDistance": 8
+  },
+  "director": {
+    "reliefAfterChase": [
+      60,
+      90
+    ],
+    "safeTooLong": 150,
+    "maxCampSeconds": 20,
+    "campRadius": 2.6,
+    "minSpawnDistance": 6,
+    "firstAppearance": 40
+  },
+  "difficulty": {
+    "story": {
+      "hearing": 0.75,
+      "chaseSpeed": 0.9,
+      "randomCheck": 0.05,
+      "decay": 1.4
+    },
+    "standard": {
+      "hearing": 1,
+      "chaseSpeed": 1,
+      "randomCheck": 0.15,
+      "decay": 1
+    },
+    "nightmare": {
+      "hearing": 1.25,
+      "chaseSpeed": 1.06,
+      "randomCheck": 0.3,
+      "decay": 0.75
+    }
+  },
+  "nav": {
+    "cell": 0.25,
+    "agentRadius": 0.25
+  },
+  "death": {
+    "grabSeconds": 1.1,
+    "blackSeconds": 0.5
+  },
+  "hint": {
+    "idleSeconds": 180
+  },
+  "radio": {
+    "seconds": 30
+  }
+}

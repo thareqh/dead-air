@@ -1,0 +1,465 @@
+{
+ "id": "ch4",
+ "emax": 16,
+ "materials": {
+  "metal_office_desk__0": {
+   "model": "metal_office_desk",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_office_desk_diff_1k.jpg",
+   "arm": "metal_office_desk_arm_1k.jpg",
+   "nor": "metal_office_desk_nor_gl_1k.jpg"
+  },
+  "metal_office_desk__1": {
+   "model": "metal_office_desk",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_office_desk_diff_1k.jpg",
+   "arm": "metal_office_desk_arm_1k.jpg",
+   "nor": "metal_office_desk_nor_gl_1k.jpg"
+  },
+  "metal_office_desk__2": {
+   "model": "metal_office_desk",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_office_desk_diff_1k.jpg",
+   "arm": "metal_office_desk_arm_1k.jpg",
+   "nor": "metal_office_desk_nor_gl_1k.jpg"
+  },
+  "metal_office_desk__3": {
+   "model": "metal_office_desk",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_office_desk_diff_1k.jpg",
+   "arm": "metal_office_desk_arm_1k.jpg",
+   "nor": "metal_office_desk_nor_gl_1k.jpg"
+  },
+  "SchoolChair_01__4": {
+   "model": "SchoolChair_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "SchoolChair_01_diff_1k.jpg",
+   "arm": "SchoolChair_01_arm_1k.jpg",
+   "nor": "SchoolChair_01_nor_gl_1k.jpg"
+  },
+  "desk_lamp_arm_01__5": {
+   "model": "desk_lamp_arm_01",
+   "blend": false,
+   "emissive": 2,
+   "diff": "desk_lamp_arm_01_diff_1k.jpg",
+   "arm": "desk_lamp_arm_01_arm_1k.jpg",
+   "nor": "desk_lamp_arm_01_nor_gl_1k.jpg"
+  },
+  "desk_lamp_arm_01_light__5": {
+   "model": "desk_lamp_arm_01",
+   "blend": false,
+   "emissive": 2,
+   "diff": "desk_lamp_arm_01_diff_1k.jpg",
+   "arm": "desk_lamp_arm_01_arm_1k.jpg",
+   "nor": "desk_lamp_arm_01_nor_gl_1k.jpg"
+  },
+  "portable_cassette_player__6": {
+   "model": "portable_cassette_player",
+   "blend": false,
+   "emissive": 0,
+   "diff": "portable_cassette_player_diff_1k.jpg",
+   "arm": "portable_cassette_player_arm_1k.jpg",
+   "nor": "portable_cassette_player_nor_gl_1k.jpg"
+  },
+  "portable_cassette_player_glass__6": {
+   "model": "portable_cassette_player",
+   "blend": true,
+   "emissive": 0,
+   "diff": "portable_cassette_player_diff_1k.jpg",
+   "arm": "portable_cassette_player_arm_1k.jpg",
+   "nor": "portable_cassette_player_nor_gl_1k.jpg"
+  },
+  "metal_office_desk__7": {
+   "model": "metal_office_desk",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_office_desk_diff_1k.jpg",
+   "arm": "metal_office_desk_arm_1k.jpg",
+   "nor": "metal_office_desk_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver__8": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver_accessories__8": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_accessories_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_accessories_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_accessories_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver__9": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver_accessories__9": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_accessories_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_accessories_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_accessories_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_body__10": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_body_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_body_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_body_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_glass__10": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": true,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_glass_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_glass_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_glass_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_paper__10": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_paper_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_paper_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_paper_nor_gl_1k.jpg"
+  },
+  "military_crate_m_01__11": {
+   "model": "old_military_crate",
+   "blend": false,
+   "emissive": 0,
+   "diff": "old_military_crate_diff_1k.jpg",
+   "arm": "old_military_crate_arm_1k.jpg",
+   "nor": "old_military_crate_nor_gl_1k.jpg"
+  },
+  "power_box_01__12": {
+   "model": "power_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "power_box_01_diff_1k.jpg",
+   "arm": "power_box_01_arm_1k.jpg",
+   "nor": "power_box_01_nor_gl_1k.jpg"
+  },
+  "portable_generator__13": {
+   "model": "portable_generator",
+   "blend": false,
+   "emissive": 0,
+   "diff": "portable_generator_diff_1k.jpg",
+   "arm": "portable_generator_arm_1k.jpg",
+   "nor": "portable_generator_nor_gl_1k.jpg"
+  },
+  "portable_generator_glass__13": {
+   "model": "portable_generator",
+   "blend": true,
+   "emissive": 0,
+   "diff": "portable_generator_diff_1k.jpg",
+   "arm": "portable_generator_arm_1k.jpg",
+   "nor": "portable_generator_nor_gl_1k.jpg"
+  },
+  "steel_frame_shelves_03__14": {
+   "model": "steel_frame_shelves_03",
+   "blend": false,
+   "emissive": 0,
+   "diff": "steel_frame_shelves_03_diff_1k.jpg",
+   "arm": "steel_frame_shelves_03_arm_1k.jpg",
+   "nor": "steel_frame_shelves_03_nor_gl_1k.jpg"
+  },
+  "steel_frame_shelves_03_drawers__14": {
+   "model": "steel_frame_shelves_03",
+   "blend": false,
+   "emissive": 0,
+   "diff": "steel_frame_shelves_03_drawers_diff_1k.jpg",
+   "arm": "steel_frame_shelves_03_drawers_arm_1k.jpg",
+   "nor": "steel_frame_shelves_03_drawers_nor_gl_1k.jpg"
+  },
+  "metal_tool_chest__15": {
+   "model": "metal_tool_chest",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_tool_chest_diff_1k.jpg",
+   "arm": "metal_tool_chest_arm_1k.jpg",
+   "nor": "metal_tool_chest_nor_gl_1k.jpg"
+  },
+  "utility_box_01__16": {
+   "model": "utility_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "utility_box_01_diff_1k.jpg",
+   "arm": "utility_box_01_arm_1k.jpg",
+   "nor": "utility_box_01_nor_gl_1k.jpg"
+  },
+  "utility_box_01__17": {
+   "model": "utility_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "utility_box_01_diff_1k.jpg",
+   "arm": "utility_box_01_arm_1k.jpg",
+   "nor": "utility_box_01_nor_gl_1k.jpg"
+  },
+  "cardboard_box_01__18": {
+   "model": "cardboard_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "cardboard_box_01_diff_1k.jpg",
+   "arm": "cardboard_box_01_arm_1k.jpg",
+   "nor": "cardboard_box_01_nor_gl_1k.jpg"
+  },
+  "cardboard_box_01__19": {
+   "model": "cardboard_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "cardboard_box_01_diff_1k.jpg",
+   "arm": "cardboard_box_01_arm_1k.jpg",
+   "nor": "cardboard_box_01_nor_gl_1k.jpg"
+  },
+  "retro_multimeter__20": {
+   "model": "retro_multimeter",
+   "blend": false,
+   "emissive": 0,
+   "diff": "retro_multimeter_diff_1k.jpg",
+   "arm": "retro_multimeter_arm_1k.jpg",
+   "nor": "retro_multimeter_nor_gl_1k.jpg"
+  },
+  "retro_multimeter_glass__20": {
+   "model": "retro_multimeter",
+   "blend": true,
+   "emissive": 0,
+   "diff": "retro_multimeter_diff_1k.jpg",
+   "arm": "retro_multimeter_arm_1k.jpg",
+   "nor": "retro_multimeter_nor_gl_1k.jpg"
+  },
+  "television_02__21": {
+   "model": "television_02",
+   "blend": false,
+   "emissive": 0,
+   "diff": "television_02_diff_1k.jpg",
+   "arm": "television_02_arm_1k.jpg",
+   "nor": "television_02_nor_gl_1k.jpg"
+  },
+  "cardboard_box_01__22": {
+   "model": "cardboard_box_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "cardboard_box_01_diff_1k.jpg",
+   "arm": "cardboard_box_01_arm_1k.jpg",
+   "nor": "cardboard_box_01_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_body__23": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_body_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_body_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_body_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_glass__23": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": true,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_glass_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_glass_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_glass_nor_gl_1k.jpg"
+  },
+  "korean_fire_extinguisher_01_paper__23": {
+   "model": "korean_fire_extinguisher_01",
+   "blend": false,
+   "emissive": 0,
+   "diff": "korean_fire_extinguisher_01_paper_diff_1k.jpg",
+   "arm": "korean_fire_extinguisher_01_paper_arm_1k.jpg",
+   "nor": "korean_fire_extinguisher_01_paper_nor_gl_1k.jpg"
+  },
+  "portable_generator__24": {
+   "model": "portable_generator",
+   "blend": false,
+   "emissive": 0,
+   "diff": "portable_generator_diff_1k.jpg",
+   "arm": "portable_generator_arm_1k.jpg",
+   "nor": "portable_generator_nor_gl_1k.jpg"
+  },
+  "portable_generator_glass__24": {
+   "model": "portable_generator",
+   "blend": true,
+   "emissive": 0,
+   "diff": "portable_generator_diff_1k.jpg",
+   "arm": "portable_generator_arm_1k.jpg",
+   "nor": "portable_generator_nor_gl_1k.jpg"
+  },
+  "metal_tool_chest__25": {
+   "model": "metal_tool_chest",
+   "blend": false,
+   "emissive": 0,
+   "diff": "metal_tool_chest_diff_1k.jpg",
+   "arm": "metal_tool_chest_arm_1k.jpg",
+   "nor": "metal_tool_chest_nor_gl_1k.jpg"
+  },
+  "steel_frame_shelves_03__26": {
+   "model": "steel_frame_shelves_03",
+   "blend": false,
+   "emissive": 0,
+   "diff": "steel_frame_shelves_03_diff_1k.jpg",
+   "arm": "steel_frame_shelves_03_arm_1k.jpg",
+   "nor": "steel_frame_shelves_03_nor_gl_1k.jpg"
+  },
+  "steel_frame_shelves_03_drawers__26": {
+   "model": "steel_frame_shelves_03",
+   "blend": false,
+   "emissive": 0,
+   "diff": "steel_frame_shelves_03_drawers_diff_1k.jpg",
+   "arm": "steel_frame_shelves_03_drawers_arm_1k.jpg",
+   "nor": "steel_frame_shelves_03_drawers_nor_gl_1k.jpg"
+  },
+  "retro_multimeter__27": {
+   "model": "retro_multimeter",
+   "blend": false,
+   "emissive": 0,
+   "diff": "retro_multimeter_diff_1k.jpg",
+   "arm": "retro_multimeter_arm_1k.jpg",
+   "nor": "retro_multimeter_nor_gl_1k.jpg"
+  },
+  "retro_multimeter_glass__27": {
+   "model": "retro_multimeter",
+   "blend": true,
+   "emissive": 0,
+   "diff": "retro_multimeter_diff_1k.jpg",
+   "arm": "retro_multimeter_arm_1k.jpg",
+   "nor": "retro_multimeter_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver__28": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_nor_gl_1k.jpg"
+  },
+  "vintage_radio_transceiver_accessories__28": {
+   "model": "vintage_radio_transceiver",
+   "blend": false,
+   "emissive": 0,
+   "diff": "vintage_radio_transceiver_accessories_diff_1k.jpg",
+   "arm": "vintage_radio_transceiver_accessories_arm_1k.jpg",
+   "nor": "vintage_radio_transceiver_accessories_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__29": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__29": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__30": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__30": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__31": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__31": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__32": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__32": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__33": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__33": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights__34": {
+   "model": "mounted_fluorescent_lights",
+   "blend": false,
+   "emissive": 0,
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  },
+  "mounted_fluorescent_lights_glass__34": {
+   "model": "mounted_fluorescent_lights",
+   "blend": true,
+   "emissive": 0,
+   "emis": "mounted_fluorescent_lights_emission_1k.jpg",
+   "diff": "mounted_fluorescent_lights_diff_1k.jpg",
+   "arm": "mounted_fluorescent_lights_arm_1k.jpg",
+   "nor": "mounted_fluorescent_lights_nor_gl_1k.jpg"
+  }
+ },
+ "triangles": {
+  "arch": 168198,
+  "props": 103489
+ },
+ "fast": false
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">DEAD AIR</string>
+    <string name="title_activity_main">DEAD AIR</string>
+    <string name="package_name">com.deadair.game</string>
+    <string name="custom_url_scheme">com.deadair.game</string>
+</resources>

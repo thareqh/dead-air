@@ -1,0 +1,347 @@
+{
+  "_comment": "Voice clips. Lines with a recording in recordings/voice/ use it (docs/VOICE_SCRIPT.md). All other lines are AI-GENERATED PLACEHOLDERS (tools/audio/speak.mjs): Kokoro-82M (Apache-2.0) by default, or Chatterbox (Resemble AI, MIT) cloning a Kokoro reference voice per character with --engine=chatterbox. characters.<name>.neural sets the Kokoro voice, speed and Chatterbox delivery. Rendered by tools/audio/make_voices.mjs.",
+  "characters": {
+    "mara": {
+      "tts": "Microsoft Zira Desktop",
+      "rate": -1,
+      "pitch": 0.96,
+      "direction": "Mara Voss, 34, sound archivist. Low, controlled, close to the mic. She knows sound carries: never project. Tired, dry, frightened underneath.",
+      "neural": {
+        "kokoro": "bf_emma",
+        "speed": 0.92,
+        "exaggeration": 0.55,
+        "cfg": 0.4
+      }
+    },
+    "renn": {
+      "tts": "Microsoft David Desktop",
+      "rate": -3,
+      "pitch": 0.84,
+      "direction": "Aldous Renn, 58, station chief. Slow, heavy, gravelly. Grief made flat. On tape, a man dictating at night who has stopped expecting anyone to hear.",
+      "neural": {
+        "kokoro": "bm_george",
+        "speed": 0.85,
+        "exaggeration": 0.4,
+        "cfg": 0.35
+      }
+    },
+    "lasko": {
+      "tts": "Microsoft David Desktop",
+      "rate": 1,
+      "pitch": 1.04,
+      "direction": "Piotr Lasko, night-shift operator, 40s. Quick, procedural, a little too cheerful at first; later clipped and nervous.",
+      "neural": {
+        "kokoro": "bm_lewis",
+        "speed": 1.0,
+        "exaggeration": 0.5,
+        "cfg": 0.5
+      }
+    },
+    "okonjo": {
+      "tts": "Microsoft Zira Desktop",
+      "rate": -1,
+      "pitch": 0.88,
+      "direction": "Dr. Halima Okonjo, signals analyst, 40s. Precise, measured, clinical; the fear shows only in what she leaves out.",
+      "neural": {
+        "kokoro": "bf_isabella",
+        "speed": 0.95,
+        "exaggeration": 0.4,
+        "cfg": 0.5
+      }
+    },
+    "toby": {
+      "tts": "Microsoft David Desktop",
+      "rate": 0,
+      "pitch": 1.13,
+      "direction": "Toby Voss, 22, junior technician, Mara's brother. Young, warm, hoarse from weeks of not speaking. Whispered, urgent.",
+      "neural": {
+        "kokoro": "bm_fable",
+        "speed": 0.95,
+        "exaggeration": 0.6,
+        "cfg": 0.4
+      }
+    },
+    "castellanos": {
+      "tts": "Microsoft Zira Desktop",
+      "rate": -1,
+      "pitch": 0.93,
+      "direction": "Noreen Castellanos, cook and quartermaster, 50s. Warm, motherly, practical.",
+      "neural": {
+        "kokoro": "bf_alice",
+        "speed": 0.95,
+        "exaggeration": 0.5,
+        "cfg": 0.5
+      }
+    },
+    "dvorak": {
+      "tts": "Microsoft David Desktop",
+      "rate": -1,
+      "pitch": 0.95,
+      "direction": "Samir Dvorak, relief radio operator, 30s. Restless, sardonic, then panicked.",
+      "neural": {
+        "kokoro": "bm_daniel",
+        "speed": 1.0,
+        "exaggeration": 0.55,
+        "cfg": 0.5
+      }
+    },
+    "ellen": {
+      "tts": "Microsoft Zira Desktop",
+      "rate": -3,
+      "pitch": 1.02,
+      "direction": "Ellen Renn, the chief's late wife. Soft, kind, a little far away.",
+      "neural": {
+        "kokoro": "bf_lily",
+        "speed": 0.9,
+        "exaggeration": 0.45,
+        "cfg": 0.4
+      }
+    }
+  },
+  "speakers": {
+    "LASKO": "lasko",
+    "RENN": "renn",
+    "OKONJO": "okonjo",
+    "MARA": "mara",
+    "YOUR VOICE": "mara",
+    "A MAN": "renn",
+    "TOBY": "toby",
+    "RADIO": "dvorak"
+  },
+  "clips": {
+    "tape_T02": {
+      "tape": "T02",
+      "fx": "tape"
+    },
+    "tape_T03": {
+      "tape": "T03",
+      "fx": "tape"
+    },
+    "tape_T04": {
+      "tape": "T04",
+      "fx": "tape"
+    },
+    "tape_T05": {
+      "tape": "T05",
+      "fx": "tape"
+    },
+    "mara_intro1": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "Halden Ridge. Seven years of nobody."
+        }
+      ]
+    },
+    "mara_intro2": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "Power first. Then I find you."
+        }
+      ]
+    },
+    "mara_hello": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "Hello? Is somebody on this floor?"
+        }
+      ]
+    },
+    "mara_myvoice": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "That's my voice. It's been listening to me."
+        }
+      ]
+    },
+    "mara_power": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "Lights. And the lock on the stairs."
+        }
+      ]
+    },
+    "lure_somebody": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "THE VOICE",
+          "text": "Somebody is."
+        }
+      ]
+    },
+    "lure_hello": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "THE VOICE",
+          "text": "Hello? Is somebody on this floor?"
+        }
+      ]
+    },
+    "lure_nightlog": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "lasko",
+          "speaker": "THE VOICE",
+          "text": "Night log. Night log, Lasko."
+        }
+      ]
+    },
+    "lure_supper": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "castellanos",
+          "speaker": "THE VOICE",
+          "text": "What's for supper?"
+        }
+      ]
+    },
+    "lure_notme": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "dvorak",
+          "speaker": "THE VOICE",
+          "text": "It isn't me."
+        }
+      ]
+    },
+    "lure_mara": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "toby",
+          "speaker": "THE VOICE",
+          "text": "Mara?"
+        }
+      ]
+    },
+    "lure_askagain": {
+      "fx": "mimic",
+      "lines": [
+        {
+          "voice": "ellen",
+          "speaker": "THE VOICE",
+          "text": "Ask me again."
+        }
+      ]
+    },
+    "cine_toby_87a": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "Mara. It's the nineteenth. I'm the last one left."
+        }
+      ]
+    },
+    "cine_toby_87b": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "It's here."
+        }
+      ]
+    },
+    "cine_toby_lure": {
+      "fx": "tape",
+      "lines": [
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "Mara. It's me. It's Toby."
+        },
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "I'm still up here. I know how that sounds."
+        },
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "Come and get me. Please."
+        }
+      ],
+      "speed": 0.86,
+      "gap": 0.85
+    },
+    "cine_toby_warning": {
+      "fx": "tape",
+      "lines": [
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "If you're hearing this, I'm already gone."
+        },
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "Whatever calls you in my voice, it isn't me."
+        },
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "It can't see. It hears."
+        },
+        {
+          "voice": "toby",
+          "speaker": "TOBY",
+          "text": "Don't come. And if you do, don't make a sound."
+        }
+      ],
+      "speed": 1.12,
+      "whisper": 0.85,
+      "gap": 0.35
+    },
+    "cine_radio": {
+      "fx": "tape",
+      "lines": [
+        {
+          "voice": "dvorak",
+          "speaker": "RADIO",
+          "text": "The pass road to Halden Ridge remains closed tonight, with more heavy snow to come."
+        }
+      ]
+    },
+    "cine_mara_drive": {
+      "fx": "live",
+      "lines": [
+        {
+          "voice": "mara",
+          "speaker": "MARA",
+          "text": "Seven years, Toby. I'm coming."
+        }
+      ]
+    }
+  },
+  "lures": [
+    "lure_hello",
+    "lure_nightlog",
+    "lure_supper",
+    "lure_notme",
+    "lure_mara",
+    "lure_askagain"
+  ]
+}

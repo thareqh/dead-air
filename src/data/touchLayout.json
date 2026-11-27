@@ -1,0 +1,11 @@
+{
+  "lookZoneStart": 0.45,
+  "buttons": [
+    { "action": "interact", "label": "btn.interact", "right": 24, "bottom": 88, "size": 76, "mode": "hold" },
+    { "action": "crouch", "label": "btn.crouch", "right": 116, "bottom": 24, "size": 60, "mode": "tap" },
+    { "action": "flashlight", "label": "btn.flashlight", "right": 24, "bottom": 180, "size": 60, "mode": "hold" },
+    { "action": "recorder", "label": "btn.recorder", "right": 116, "bottom": 100, "size": 60, "mode": "hold" },
+    { "action": "peekRight", "label": "btn.peekRight", "right": 192, "bottom": 24, "size": 56, "mode": "hold" },
+    { "action": "peekLeft", "label": "btn.peekLeft", "right": 260, "bottom": 24, "size": 56, "mode": "hold" }
+  ]
+}

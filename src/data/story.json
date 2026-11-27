@@ -1,0 +1,1132 @@
+{
+  "_comment": "The script. Tapes are played as timed subtitles (and voiced from src/data/voices.json); notes and labels are rendered to paper by tools/textures/make_paper.ps1. See docs/STORY.md for the story they tell.",
+  "tapes": {
+    "T02": {
+      "title": "First Intercept",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "LASKO",
+          "text": "Night log. Lasko. Twenty-eighth of October, ten past two.",
+          "seconds": 3.6
+        },
+        {
+          "speaker": "LASKO",
+          "text": "There's a carrier on five-one-seven-zero. That band has been dead for twenty years.",
+          "seconds": 4.6
+        },
+        {
+          "speaker": "LASKO",
+          "text": "And there's a voice under it.",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "LASKO",
+          "text": "It's repeating what I say in this room. Word for word. In my voice.",
+          "seconds": 4.4
+        },
+        {
+          "speaker": "LASKO",
+          "text": "I'm logging it as an echo. It isn't an echo.",
+          "seconds": 3.4
+        }
+      ]
+    },
+    "T04": {
+      "title": "The Chief's Memo",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "RENN",
+          "text": "Renn. Third of November.",
+          "seconds": 2.2
+        },
+        {
+          "speaker": "RENN",
+          "text": "I've locked my office. The code is the day this station went on air.",
+          "seconds": 4.2
+        },
+        {
+          "speaker": "RENN",
+          "text": "It's on the brass plaque in reception, if anyone forgets.",
+          "seconds": 3.4
+        },
+        {
+          "speaker": "RENN",
+          "text": "Nobody reports the signal to the Authority.",
+          "seconds": 2.8
+        },
+        {
+          "speaker": "RENN",
+          "text": "Last night it spoke to me in my wife's voice. Ellen's been dead since March.",
+          "seconds": 4.8
+        },
+        {
+          "speaker": "RENN",
+          "text": "I need to hear it again.",
+          "seconds": 2.4
+        }
+      ]
+    },
+    "T05": {
+      "title": "It Calls People",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "OKONJO",
+          "text": "Okonjo. Ninth of November.",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "It doesn't just copy us any more. It answers.",
+          "seconds": 3.2
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "Last night Gideon heard Ilse calling him from the east corridor. Ilse was asleep in the bunk room.",
+          "seconds": 5.4
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "Gideon went to see what she wanted. We have not found him.",
+          "seconds": 3.8
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "If you hear someone you know calling you in the dark, do not answer.",
+          "seconds": 4.2
+        }
+      ]
+    },
+    "T03": {
+      "title": "Unlabelled (recorded tonight)",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "YOUR VOICE",
+          "text": "Hello? Is somebody on this floor?",
+          "seconds": 3.2
+        },
+        {
+          "speaker": "A MAN",
+          "text": "Somebody is.",
+          "seconds": 2.4
+        }
+      ]
+    },
+    "T06": {
+      "title": "Out of Sequence",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "ANSEL",
+          "text": "Ansel, archive. Twelfth of November. For whoever files after me.",
+          "seconds": 5
+        },
+        {
+          "speaker": "ANSEL",
+          "text": "The Chief has me pulling the answer-day recordings out of sequence. Three reels, red leader.",
+          "seconds": 7
+        },
+        {
+          "speaker": "ANSEL",
+          "text": "I've logged them in the green book on my desk, in the order they were cut, because the labels won't tell you.",
+          "seconds": 9.7
+        },
+        {
+          "speaker": "ANSEL",
+          "text": "Play them out of order and it's only noise.",
+          "seconds": 4.7
+        },
+        {
+          "speaker": "ANSEL",
+          "text": "And walk softly down here. I don't know why I'm saying that. The shelves ring.",
+          "seconds": 7
+        }
+      ]
+    },
+    "T07": {
+      "title": "Red Leader, Lasko's Reel",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "RENN",
+          "text": "Session one. State the day.",
+          "seconds": 3.1
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "State the day.",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "Oh-nine.",
+          "seconds": 1.6
+        },
+        {
+          "speaker": "RENN",
+          "text": "I didn't tell it that.",
+          "seconds": 3.1
+        }
+      ]
+    },
+    "T08": {
+      "title": "Red Leader, Okonjo's Reel",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "RENN",
+          "text": "Month.",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "Month. ... Eleven.",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "ELLEN?",
+          "text": "Aldous. It's me. It's Ellen.",
+          "seconds": 2.9
+        },
+        {
+          "speaker": "RENN",
+          "text": "Ellen?",
+          "seconds": 2.4
+        },
+        {
+          "speaker": "ELLEN?",
+          "text": "It's so cold here, Aldous. Ask me again.",
+          "seconds": 3.7
+        },
+        {
+          "speaker": "RENN",
+          "text": "Stop the tape. Stop the tape.",
+          "seconds": 3.0
+        }
+      ]
+    },
+    "T09": {
+      "title": "Red Leader, the Chief's Reel",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "MARCHETTI",
+          "text": "Chief, that's enough. Ellen died in March, Aldous. That isn't her.",
+          "seconds": 5.3
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "That isn't her. Year.",
+          "seconds": 2.5
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "Eighty-seven. Eighty-seven. Eighty-seven.",
+          "seconds": 3.7
+        },
+        {
+          "speaker": "MARCHETTI",
+          "text": "It isn't answering us. It's reading us. Chief? Chief, switch it off.",
+          "seconds": 5.4
+        }
+      ]
+    },
+    "T10": {
+      "title": "Kitchen Inventory",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "CASTELLANOS",
+          "text": "Castellanos, kitchen inventory. Not that anyone's eating.",
+          "seconds": 3.9
+        },
+        {
+          "speaker": "CASTELLANOS",
+          "text": "Gideon's been gone eight days. The Chief says he walked down to the valley. His boots are still by the door.",
+          "seconds": 9.3
+        },
+        {
+          "speaker": "CASTELLANOS",
+          "text": "Last night I heard Gideon in the corridor, asking what's for supper. I had my hand on the latch.",
+          "seconds": 8.5
+        },
+        {
+          "speaker": "CASTELLANOS",
+          "text": "Toby stopped me. He'd written on his palm: don't answer.",
+          "seconds": 5
+        },
+        {
+          "speaker": "CASTELLANOS",
+          "text": "That boy hasn't said a word aloud in over a week.",
+          "seconds": 5.4
+        }
+      ]
+    },
+    "T11": {
+      "title": "What Works",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "DVORAK",
+          "text": "Dvorak. Here's what works. It can't see.",
+          "seconds": 3.9
+        },
+        {
+          "speaker": "DVORAK",
+          "text": "I stood a metre from it in the mess with my hand over my mouth, and it walked straight past me to the wireless Noreen left on.",
+          "seconds": 11.6
+        },
+        {
+          "speaker": "DVORAK",
+          "text": "It goes to the loudest thing. So leave a radio on in a room you're not in. Then walk. Don't run. Running is loud.",
+          "seconds": 10.4
+        },
+        {
+          "speaker": "DVORAK",
+          "text": "I'm going for the road tonight.",
+          "seconds": 3.5
+        }
+      ]
+    },
+    "T12": {
+      "title": "Drown the Cable",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "MARCHETTI",
+          "text": "Marchetti. Sixth of December. I've flooded the sublevel.",
+          "seconds": 4.3
+        },
+        {
+          "speaker": "MARCHETTI",
+          "text": "The transmitter feed runs through the cable trench, and I thought: drown the cable, kill the voice. It only made the place loud.",
+          "seconds": 10
+        },
+        {
+          "speaker": "MARCHETTI",
+          "text": "If anyone needs to drain it, the diagram is on the pump room wall. Follow the pipe, not the numbers on the wheels. Gideon hung those wrong years ago.",
+          "seconds": 12.4
+        },
+        {
+          "speaker": "MARCHETTI",
+          "text": "The Chief doesn't sleep now. I don't think he's the Chief.",
+          "seconds": 5.4
+        }
+      ]
+    },
+    "T13": {
+      "title": "For Mara",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "TOBY",
+          "text": "Mara. It's Toby. The real one. I haven't spoken since the road closed, and my voice sounds strange.",
+          "seconds": 7.3
+        },
+        {
+          "speaker": "TOBY",
+          "text": "So you know what happened. In October a voice came in on a dead frequency. It copied anything we said near a microphone. Then it started answering.",
+          "seconds": 10.3
+        },
+        {
+          "speaker": "TOBY",
+          "text": "It answered the Chief in his wife's voice. Ellen. She died in March. He sat at the receiver every night, asking it to be her.",
+          "seconds": 8.9
+        },
+        {
+          "speaker": "TOBY",
+          "text": "He stopped eating. He stopped sleeping. Then he taped his eyes shut. He said he could hear her better in the dark.",
+          "seconds": 8.3
+        },
+        {
+          "speaker": "TOBY",
+          "text": "When he came out of the hall on the twentieth, he'd blinded himself. He doesn't need eyes now. It's in him. It walks around in him.",
+          "seconds": 9.3
+        },
+        {
+          "speaker": "TOBY",
+          "text": "Everyone who answers it, it keeps. Their voice, not them. That's what it calls you with.",
+          "seconds": 6.7
+        },
+        {
+          "speaker": "TOBY",
+          "text": "It only has what we give it. Every word. So I stopped talking.",
+          "seconds": 5.0
+        },
+        {
+          "speaker": "TOBY",
+          "text": "But it's been using your name, in my voice, so that I'd answer. So I'm answering. On my terms.",
+          "seconds": 7.0
+        },
+        {
+          "speaker": "TOBY",
+          "text": "If you came here, don't ask it anything. Not if it sounds like me. Not if it sounds like Mum.",
+          "seconds": 7.0
+        },
+        {
+          "speaker": "TOBY",
+          "text": "I love you. That's all it gets.",
+          "seconds": 3.1
+        }
+      ]
+    },
+    "T14": {
+      "title": "Ask Me Again",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "RENN",
+          "text": "Renn. Eleventh of December. They think I keep it on for the science.",
+          "seconds": 6.2
+        },
+        {
+          "speaker": "RENN",
+          "text": "Ellen died in March. In November something said my name in my own voice.",
+          "seconds": 6.6
+        },
+        {
+          "speaker": "RENN",
+          "text": "If it knows what I will say, it knows what comes after. So I asked it where she is.",
+          "seconds": 8.5
+        },
+        {
+          "speaker": "RENN",
+          "text": "It answered in her voice. It said, ask me again. So I do. Every night.",
+          "seconds": 7
+        },
+        {
+          "speaker": "RENN",
+          "text": "I've taped my eyes. I hear her better in the dark.",
+          "seconds": 4.3
+        },
+        {
+          "speaker": "RENN",
+          "text": "It needs more voices to get hers right. It told me so.",
+          "seconds": 5.8
+        }
+      ]
+    },
+    "T15": {
+      "title": "Last Notes",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "OKONJO",
+          "text": "Okonjo. Last notes. It isn't a broadcast. There's no transmitter out there.",
+          "seconds": 5.8
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "The carrier comes from in here, from whoever talks to it most. The Chief hums it now, in his chest.",
+          "seconds": 8.9
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "The three consoles hold it in tune: low, mid, high. Match them and it gathers at the main desk, whole.",
+          "seconds": 8.9
+        },
+        {
+          "speaker": "OKONJO",
+          "text": "The master reel has every voice it took. All nine of us will be on it soon.",
+          "seconds": 7.7
+        }
+      ]
+    },
+    "T16": {
+      "title": "Master Reel",
+      "placeholderVoice": true,
+      "lines": [
+        {
+          "speaker": "THE VOICE",
+          "text": "Mara. Mara Voss. Sound archivist.",
+          "seconds": 3.1
+        },
+        {
+          "speaker": "THE VOICE",
+          "text": "You'll say: I'm here to listen.",
+          "seconds": 3.5
+        },
+        {
+          "speaker": "TOBY?",
+          "text": "No, you're not. You're here to ask.",
+          "seconds": 3.9
+        },
+        {
+          "speaker": "THE VOICES",
+          "text": "Ask.",
+          "seconds": 1.6
+        }
+      ]
+    }
+  },
+  "notes": {
+    "N03": {
+      "title": "Visitor Log",
+      "body": "Last entries:\n19 Oct — fuel delivery.\n22 Oct — Mrs E. Renn's effects collected (signed A. Renn).\n\nAfter that the column is blank, except one line with no date, in pencil:\n\nwho is this",
+      "page": {
+        "style": "ledger",
+        "size": [
+          1024,
+          720
+        ],
+        "rows": [
+          [
+            "DATE",
+            "NAME",
+            "PURPOSE OF VISIT",
+            "SIGNED"
+          ],
+          [
+            "14/10/87",
+            "Fjell Haulage",
+            "Diesel, 400 L",
+            "K. Halvorsen"
+          ],
+          [
+            "19/10/87",
+            "Fjell Haulage",
+            "Fuel delivery",
+            "K. Halvorsen"
+          ],
+          [
+            "22/10/87",
+            "Renn, A.",
+            "Mrs E. Renn: effects collected",
+            "A. Renn"
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "who is this",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ],
+          [
+            "",
+            "",
+            "",
+            ""
+          ]
+        ]
+      }
+    },
+    "N05": {
+      "title": "Taped Inside the Fuse Panel",
+      "body": "Pulled the three fuses so he can't run the receiver all night.\n\nOne's in my desk. One's on the switchboard shelf. He took the big one off me and locked it in his office.\n\nRatings matter: 5 lights, 15 locks, 30 heat. The stairwell lock is on the EAST feed. The fuse box is in the utility room.\n\n— G.F.",
+      "page": {
+        "style": "notebook",
+        "size": [
+          640,
+          900
+        ],
+        "ink": "#1b2547",
+        "font": "Ink Free"
+      }
+    },
+    "N07": {
+      "title": "Lasko's Slip",
+      "body": "It copies anything said out loud near a microphone. Every microphone in the building.\n\nTried saying nothing for an hour. It said nothing too.\nTried whispering. It whispered back.\n\nIt only gets what we give it. It only finds what it hears.",
+      "page": {
+        "style": "slip",
+        "size": [
+          560,
+          560
+        ],
+        "ink": "#202020",
+        "font": "Segoe Print",
+        "paper": "#d9d0a0"
+      }
+    },
+    "plaque": {
+      "title": "Brass Plaque",
+      "body": "HALDEN RIDGE MONITORING STATION\n\nCommissioned\n14 March 1961\n\nNational Broadcast Standards Authority",
+      "page": {
+        "style": "plaque",
+        "size": [
+          920,
+          600
+        ]
+      }
+    },
+    "N08": {
+      "title": "The Green Logbook",
+      "body": "ANSWER-DAY REELS (red leader)\nOrder as cut, 9/11:\n\n1st: Lasko's. Shelved with the booth copies, east stacks, top shelf by the booth door.\n2nd: Dr Okonjo's. Moved to the cold store.\n3rd: the Chief's own. He keeps it on him.\n\nThread them on the booth reader LEFT TO RIGHT in that order. Out of order it is only noise.  R.A. 12/11\n\n23/11. Gideon took the Chief's reel to burn it. He went into the west stacks and did not come out.",
+      "page": {
+        "style": "notebook",
+        "size": [
+          640,
+          900
+        ],
+        "ink": "#1d3a24",
+        "font": "Ink Free"
+      }
+    },
+    "N10": {
+      "title": "Diary Page, R. Ansel",
+      "body": "It read my mother's name to me today. I never said her name in this building.\n\nThen I remembered: I did, once, in October, on the telephone, at my desk.\n\nIt keeps everything. I am an archivist. I know exactly what that is.",
+      "page": {
+        "style": "notebook",
+        "size": [
+          640,
+          900
+        ],
+        "ink": "#2a2a3a",
+        "font": "Segoe Print"
+      }
+    },
+    "N11": {
+      "title": "Requisition",
+      "body": "REQ. 87/311\nQuarter-inch tape, 200 reels.\nURGENT.\n\nReason for request:\ncontinuity of observation.\n\nAuthorised: A. Renn\nCountersigned: ______",
+      "page": {
+        "style": "slip",
+        "size": [
+          560,
+          700
+        ],
+        "ink": "#222222",
+        "font": "Courier New",
+        "paper": "#d8d2c0"
+      }
+    },
+    "N13": {
+      "title": "Postcard",
+      "body": "Tobe. They say you can't get post up there after October so this is early.\n\nDon't forget my birthday this year. It's the 26th of August, same as every year, you clown.\n\nAnd if you use it for your locker code again I'll tell everyone.\n\nM. x",
+      "page": {
+        "style": "slip",
+        "size": [
+          700,
+          480
+        ],
+        "ink": "#1f2f6a",
+        "font": "Segoe Print",
+        "paper": "#e6dfcc"
+      }
+    },
+    "N14": {
+      "title": "Toby's Rules",
+      "body": "1. Don't talk.\n2. Don't answer anyone you can't see.\n3. Don't answer anyone you can.\n4. Write it down.\n5. Walk on the sides of the stairs.\n6. If it's close, hold your breath and count eight.\n7. It is not him any more.",
+      "page": {
+        "style": "notebook",
+        "size": [
+          640,
+          900
+        ],
+        "ink": "#1b2547",
+        "font": "Ink Free"
+      }
+    },
+    "N16": {
+      "title": "Pump Room Diagram",
+      "body": "A printed diagram of the drain pumps. Four pipes run from four valve wheels to OUTFLOW, SUMP, PRIME and INTAKE. Grease pencil over it:\n\nOUTFLOW first, then SUMP, then PRIME, then shut INTAKE.\nTrace each pipe to its wheel with your finger. The number plates are wrong.\n\nI.M.",
+      "page": {
+        "style": "diagram",
+        "size": [
+          1024,
+          900
+        ],
+        "plates": [
+          2,
+          3,
+          1,
+          4
+        ],
+        "labels": [
+          "OUTFLOW",
+          "SUMP",
+          "PRIME",
+          "INTAKE"
+        ],
+        "route": [
+          3,
+          0,
+          1,
+          2
+        ]
+      }
+    },
+    "N17": {
+      "title": "Under the Door",
+      "body": "Toby. I'm going down the road tonight. I know you won't say goodbye so I'll say it for both of us.\n\nIf I make it I'll send someone. If you hear me come back and knock, it isn't me.\n\nSamir",
+      "page": {
+        "style": "slip",
+        "size": [
+          600,
+          640
+        ],
+        "ink": "#202020",
+        "font": "Ink Free",
+        "paper": "#d9d0b0"
+      }
+    },
+    "N18": {
+      "title": "Letter, Unsent",
+      "body": "Ellen.\n\nI asked again tonight. It nearly had your laugh. It needs a few more voices to get the top of it right, and I have a few more.\n\nForgive me the arithmetic.\n\nA.",
+      "page": {
+        "style": "slip",
+        "size": [
+          640,
+          760
+        ],
+        "ink": "#1d1d3a",
+        "font": "Segoe Script",
+        "paper": "#e2dbc6"
+      }
+    },
+    "N19": {
+      "title": "Okonjo's Chart",
+      "body": "Three traces, one above another: LOW, MID, HIGH. Beside each, a ghost trace slightly out of step.\n\nTurn the dial until the ghost sits inside the line. Hold it there.\n\nIt will know when you do.\n\nH.O.",
+      "page": {
+        "style": "notebook",
+        "size": [
+          640,
+          900
+        ],
+        "ink": "#3a1d1d",
+        "font": "Segoe Print"
+      }
+    },
+    "N20": {
+      "title": "On the Main Console",
+      "body": "Mara. This reel is every voice it took. It's what it is now, what keeps it walking in him.\n\nPlay my tape out through the transmitter: something true it can't use. They all go out with it.\n\nOr pull the reel apart. They all go quiet. For ever.\n\nT.",
+      "page": {
+        "style": "slip",
+        "size": [
+          560,
+          560
+        ],
+        "ink": "#1b2547",
+        "font": "Ink Free",
+        "paper": "#cdbf9c"
+      }
+    }
+  },
+  "objectives": {
+    "findFuses": "Restore the power: find the three missing fuses",
+    "placeFuses": "Fit the fuses in the fuse box in the utility room",
+    "reachStairs": "The stairwell door is open. Go down to find Toby",
+    "done": "",
+    "ch2Search": "Search the archive for Toby's tapes",
+    "ch2Reels": "Find the three red-leader reels from the logbook",
+    "ch2Reader": "Thread the reels on the reader in the listening booth, in the logbook's order",
+    "ch2Vault": "Open the vault. The reels said the code",
+    "ch2Key": "Take the lift key from the vault",
+    "ch2Lift": "Take the service lift down to the staff quarters",
+    "ch3Room": "Find Toby's room in the staff quarters",
+    "ch3Key": "Toby's door is locked. Find his key",
+    "ch3Search": "Search Toby's room",
+    "ch3Drain": "It heard the tape. Drain the cable tunnel: the pump room is at the end of the sublevel",
+    "ch3Draining": "The water is going down. Keep out of its way",
+    "ch3Tunnel": "Go through the cable tunnel to the transmitter hall",
+    "ch4Tune": "Tune the three consoles to open the cage",
+    "ch4Main": "The cage is open. Go to the main console",
+    "ch4Choose": "Toby's tape, or the master reel"
+  },
+  "hints": {
+    "fuses": "The maintenance office is the first door on the left. Someone left a note there about the fuses.",
+    "code": "The Chief's tape says his door code is the day the station went on air. The brass plaque in reception has the date.",
+    "fusebox": "The fuse box is in the small utility room on the south side of the corridor.",
+    "stairs": "It cannot see you. It hears you. Crouch, open doors slowly, and hide in a locker if it comes.",
+    "ch2Search": "The archivist's office is the first door on the left. Ansel kept a logbook.",
+    "ch2Reels": "The logbook says where the reels are: by the booth door, in the cold store, and in the west stacks where Gideon went.",
+    "ch2Reader": "The reader is in the listening booth on the north side of the stacks. Lasko's reel first, then Okonjo's, then the Chief's.",
+    "ch2Vault": "Oh-nine, eleven, eighty-seven. The vault keypad is beside its door on the east wall of the stacks.",
+    "ch2Lift": "The service lift is through the archway in the south-east corner of the stacks.",
+    "ch3Room": "The bunk corridor runs north from the mess. Toby had the room at the end.",
+    "ch3Key": "His locker is in the locker room by the showers. The postcard on the mess noticeboard knows the code.",
+    "ch3Drain": "Marchetti's diagram is on the pump room wall. Follow each pipe to its wheel: outflow, sump, prime, then intake. The number plates are wrong.",
+    "ch3Tunnel": "The bulkhead at the far end of the tunnel opens on the transmitter hall.",
+    "ch4Tune": "At each console, turn the dial until the ghost trace sits inside the line, and hold it. A radio on the far side of the hall will draw it away.",
+    "ch4Main": "The main console is inside the cage, up on the dais."
+  },
+  "labels": {
+    "tape_T02": {
+      "reel": "14",
+      "date": "28/10/87",
+      "subject": "Night log — P. Lasko",
+      "mark": ""
+    },
+    "tape_T03": {
+      "reel": "",
+      "date": "",
+      "subject": "",
+      "mark": "?"
+    },
+    "tape_T04": {
+      "reel": "22",
+      "date": "3/11/87",
+      "subject": "Memo for the board — A.R.",
+      "mark": ""
+    },
+    "tape_T05": {
+      "reel": "31",
+      "date": "9/11/87",
+      "subject": "H. Okonjo — session",
+      "mark": "RED LEADER"
+    },
+    "fuse_5": {
+      "rating": "5 A",
+      "red": false
+    },
+    "fuse_15": {
+      "rating": "15 A",
+      "red": false
+    },
+    "fuse_30": {
+      "rating": "30 A",
+      "red": true
+    },
+    "tape_T06": {
+      "reel": "41",
+      "date": "12/11/87",
+      "subject": "Archive note  R. Ansel",
+      "mark": ""
+    },
+    "tape_T07": {
+      "reel": "A-1",
+      "date": "9/11/87",
+      "subject": "Session 1  (Lasko desk)",
+      "mark": "RED LEADER"
+    },
+    "tape_T08": {
+      "reel": "A-2",
+      "date": "9/11/87",
+      "subject": "Session 1 cont. (Okonjo)",
+      "mark": "RED LEADER"
+    },
+    "tape_T09": {
+      "reel": "A-3",
+      "date": "9/11/87",
+      "subject": "Chief  DO NOT COPY",
+      "mark": "RED LEADER"
+    },
+    "tape_T10": {
+      "reel": "7",
+      "date": "1/12/87",
+      "subject": "Kitchen stores  N.C.",
+      "mark": ""
+    },
+    "tape_T11": {
+      "reel": "",
+      "date": "2/12/87",
+      "subject": "S.D.  what works",
+      "mark": ""
+    },
+    "tape_T12": {
+      "reel": "19",
+      "date": "6/12/87",
+      "subject": "Sublevel  I. Marchetti",
+      "mark": ""
+    },
+    "tape_T13": {
+      "reel": "",
+      "date": "19/12/87",
+      "subject": "MARA",
+      "mark": ""
+    },
+    "tape_T14": {
+      "reel": "88",
+      "date": "11/12/87",
+      "subject": "A.R. private",
+      "mark": ""
+    },
+    "tape_T15": {
+      "reel": "90",
+      "date": "15/12/87",
+      "subject": "Okonjo  last notes",
+      "mark": ""
+    },
+    "key_lift": {
+      "text": "LIFT",
+      "sub": "service"
+    },
+    "key_toby": {
+      "text": "B-9",
+      "sub": "T. Voss"
+    }
+  },
+  "cinematic": {
+    "clipping": {
+      "paper": "#d8d2bf",
+      "date": "Tuesday, 22 December 1987",
+      "headline": "NINE MISSING AT MOUNTAIN RADIO STATION",
+      "sub": "Avalanche feared as blizzard halts search at Halden Ridge",
+      "body": "Rescue teams were forced back yesterday from Halden Ridge Monitoring Station, where nine staff have not been heard from since the station fell silent on Saturday night. A spokesman for the National Broadcast Standards Authority said a large avalanche had been reported on the pass road. Among the missing is Tobias Voss, 22, the station's junior technician. His sister said last night: \"He rang me on Thursday. He said he'd be home for Christmas.\" The search will resume when the weather allows.",
+      "caption": "Halden Ridge Monitoring Station, photographed in 1979."
+    },
+    "envelope": {
+      "to": "Ms M. Voss\nFlat 3, 14 Canal Row\nLower Wharf",
+      "from": "Halden Ridge",
+      "postmark": [
+        "HALDEN RIDGE",
+        "9 FEB 1994"
+      ]
+    },
+    "cassette": {
+      "title": "MARA",
+      "note": "play me",
+      "date": "19.12.87"
+    },
+    "sign": {
+      "lines": [
+        "NATIONAL BROADCAST",
+        "STANDARDS AUTHORITY",
+        "",
+        "HALDEN RIDGE",
+        "MONITORING STATION",
+        "",
+        "DANGER — NO ENTRY",
+        "SITE CLOSED BY ORDER 1988"
+      ]
+    }
+  },
+  "dressing": {
+    "signs": {
+      "sign_maint": [
+        "MAINTENANCE"
+      ],
+      "sign_switch": [
+        "SWITCHBOARD"
+      ],
+      "sign_office": [
+        "GENERAL OFFICE"
+      ],
+      "sign_chief": [
+        "STATION CHIEF",
+        "A. RENN"
+      ],
+      "sign_utility": [
+        "ELECTRICAL",
+        "AUTHORISED STAFF ONLY"
+      ],
+      "sign_reception": [
+        "RECEPTION"
+      ],
+      "sign_lockers": [
+        "STAFF LOCKERS"
+      ],
+      "sign_stairs": [
+        "STAIRS — ARCHIVE B1  ↓"
+      ],
+      "sign_archive": [
+        "ARCHIVE  B1",
+        "SILENCE PLEASE"
+      ],
+      "sign_archivist": [
+        "ARCHIVIST",
+        "R. ANSEL"
+      ],
+      "sign_booth": [
+        "LISTENING BOOTH"
+      ],
+      "sign_cold": [
+        "COLD STORE",
+        "4 °C  KEEP CLOSED"
+      ],
+      "sign_vault": [
+        "VAULT",
+        "NO UNACCOMPANIED ACCESS"
+      ],
+      "sign_lift": [
+        "SERVICE LIFT",
+        "STAFF QUARTERS  ↓"
+      ],
+      "sign_silence": [
+        "SILENCE IN THE STACKS",
+        "TAPE IS FRAGILE. VOICES CARRY."
+      ],
+      "sign_mess": [
+        "MESS"
+      ],
+      "sign_kitchen": [
+        "KITCHEN"
+      ],
+      "sign_bunks": [
+        "BUNK ROOM",
+        "NIGHT SHIFT SLEEPING"
+      ],
+      "sign_lockers2": [
+        "LOCKERS",
+        "SHOWERS"
+      ],
+      "sign_toby": [
+        "B-9",
+        "T. VOSS"
+      ],
+      "sign_pump": [
+        "PUMP ROOM",
+        "SUBLEVEL DRAINAGE"
+      ],
+      "sign_trench": [
+        "CABLE TRENCH",
+        "TRANSMITTER HALL  →"
+      ],
+      "sign_hall": [
+        "TRANSMITTER HALL",
+        "DANGER  HIGH VOLTAGE"
+      ],
+      "sign_low": [
+        "CONSOLE 1",
+        "LOW BAND"
+      ],
+      "sign_mid": [
+        "CONSOLE 2",
+        "MID BAND"
+      ],
+      "sign_high": [
+        "CONSOLE 3",
+        "HIGH BAND"
+      ],
+      "sign_main": [
+        "MAIN BROADCAST",
+        "AUTHORISED: A. RENN"
+      ],
+      "sign_mast": [
+        "MAST ACCESS",
+        "NO ENTRY IN HIGH WIND"
+      ],
+      "plate_1": [
+        "1"
+      ],
+      "plate_2": [
+        "2"
+      ],
+      "plate_3": [
+        "3"
+      ],
+      "plate_4": [
+        "4"
+      ]
+    },
+    "floorplan": {
+      "title": "FIRE EVACUATION PLAN — GROUND FLOOR",
+      "here": "YOU ARE HERE",
+      "rooms": {
+        "maintenance": "MAINT.",
+        "switchboard": "SWITCHBOARD",
+        "office": "GENERAL OFFICE",
+        "chief": "STATION CHIEF",
+        "reception": "RECEPTION",
+        "utility": "ELECTRICAL",
+        "alcove": "LOCKERS",
+        "corridor": "CORRIDOR"
+      },
+      "stairs": "STAIRS ↓ ARCHIVE",
+      "footer": "N.B.S.A.  HALDEN RIDGE MONITORING STATION",
+      "youAreHere": [
+        -9.6,
+        -0.95
+      ]
+    },
+    "decals": {
+      "wall_ithears": {
+        "text": "IT HEARS YOU",
+        "sub": "keep your mouth shut",
+        "font": "Segoe Print",
+        "size": 128
+      },
+      "wall_dontanswer": {
+        "text": "IF YOU HEAR ME\nCALLING YOU\nDON'T ANSWER\n— T.",
+        "font": "Ink Free",
+        "size": 92
+      },
+      "wall_tally": {
+        "tally": 27,
+        "sub": "quiet since 23/11",
+        "font": "Ink Free",
+        "size": 50
+      },
+      "wall_saynothing": {
+        "text": "SAY NOTHING",
+        "font": "Segoe Script",
+        "size": 120
+      },
+      "wall_dontplay": {
+        "text": "DON'T PLAY\nTHEM LOUD",
+        "font": "Ink Free",
+        "size": 110,
+        "w": 900,
+        "h": 450
+      },
+      "wall_safe": {
+        "text": "SAFE IN HERE\nIT CAN'T HEAR\n— T.",
+        "font": "Ink Free",
+        "size": 92,
+        "w": 900,
+        "h": 450
+      },
+      "wall_count": {
+        "text": "HOLD YOUR BREATH\nCOUNT EIGHT",
+        "font": "Ink Free",
+        "size": 92,
+        "w": 900,
+        "h": 400
+      },
+      "wall_notme": {
+        "text": "IT ISN'T ME",
+        "font": "Segoe Print",
+        "size": 120,
+        "w": 900,
+        "h": 300
+      },
+      "wall_onetrue": {
+        "text": "ONE TRUE THING\nOR NOTHING",
+        "font": "Ink Free",
+        "size": 100,
+        "w": 900,
+        "h": 420
+      },
+      "wall_ask": {
+        "text": "ASK ME AGAIN\nASK ME AGAIN\nASK ME AGAIN",
+        "font": "Segoe Script",
+        "size": 80,
+        "w": 900,
+        "h": 420,
+        "color": "#3a0d0d"
+      },
+      "sten_outflow": {
+        "text": "OUTFLOW",
+        "stencil": true,
+        "w": 900,
+        "h": 220
+      },
+      "sten_sump": {
+        "text": "SUMP",
+        "stencil": true,
+        "w": 900,
+        "h": 220
+      },
+      "sten_prime": {
+        "text": "PRIME",
+        "stencil": true,
+        "w": 900,
+        "h": 220
+      },
+      "sten_intake": {
+        "text": "INTAKE",
+        "stencil": true,
+        "w": 900,
+        "h": 220
+      }
+    }
+  }
+}

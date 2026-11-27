@@ -1,0 +1,13 @@
+node_modules
+dist
+android/app/build
+*.keystore
+*.jks
+
+# built APKs
+apk/
+
+# local tooling and your own voice takes (the processed voices are in public/assets/audio)
+.claude/
+recordings/
+*.log
